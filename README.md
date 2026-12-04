@@ -162,9 +162,32 @@ secret later if you ever want the Tuesday notification.
 
 ## Refreshing from the phone
 
-The **Refresh** button re-runs the job on GitHub: it re-reads the Letterboxd list
-and re-checks every cinema, then reloads the page when the new data is published.
-A run takes a few minutes.
+Two speeds, because re-reading your list is cheap and re-scraping 20 cities is not.
+
+| | What it does | Time | Filmladder requests |
+| --- | --- | --- | --- |
+| **Refresh** | Re-reads the Letterboxd list, re-matches the screenings already committed in `data/` | ~1.5 min | **none** |
+| **Re-scan every cinema** | Fetches all 20 cities again | ~3.5 min | 20 |
+| Tuesday cron | Always a full scrape | ~3.5 min | 20 |
+
+Use **Refresh** after editing your list — that is the common case, and it puts no
+load on Filmladder at all. Use **Re-scan** if a film should be showing but is not
+listed, which means the stored listings predate the cinema announcing it.
+
+If the stored screenings are older than `max_stored_age_days` (default 3), a quick
+refresh upgrades itself to a full scrape rather than matching stale listings. The
+page shows both timestamps so you can always tell which you are looking at.
+
+Locally:
+
+```bash
+python -m filmalert.main --no-notify             # full scrape
+python -m filmalert.main --no-notify --list-only # re-match what is stored
+```
+
+`data/screenings.json` is committed on purpose. It is 2.4 MB but is overwritten
+rather than appended, so git deltas it to roughly 90 KB per weekly commit —
+about 4 MB of history a year, measured over 8 simulated runs.
 
 It needs a GitHub token, because starting a workflow is a write action:
 

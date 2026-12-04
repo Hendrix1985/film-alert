@@ -6,6 +6,12 @@ on:
     # late; ntfy holds the push until 12:00 Amsterdam time regardless.
     - cron: "0 6 * * 2"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "quick = re-read the list only; full = scrape every cinema"
+        type: choice
+        default: quick
+        options: [quick, full]
 
 permissions:
   contents: write   # commit data/ each run (this also keeps the cron alive)
@@ -38,13 +44,23 @@ jobs:
         run: |
           python tests/test_match.py
           python tests/test_recommend.py
+          python tests/test_stored.py
           python tests/test_notify.py
 
+      # The weekly cron always scrapes; a manual run defaults to the quick path,
+      # which re-reads Letterboxd and re-matches the committed screenings. If
+      # those are too old, main.py scrapes anyway.
       - name: Collect listings, match and notify
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python -m filmalert.main
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'full' }}
+        run: |
+          if [ "$MODE" = "quick" ]; then
+            python -m filmalert.main --list-only
+          else
+            python -m filmalert.main
+          fi
 
       - name: Commit data
         run: |

@@ -65,6 +65,47 @@ def in_window(start: str, days_ahead: int, now: datetime) -> bool:
     return now <= when <= now + timedelta(days=days_ahead)
 
 
+def load_stored_screenings(
+    path: Path, now: datetime, days_ahead: int, max_age_days: float
+) -> tuple[list[filmladder.Screening], str, str]:
+    """Re-use the screenings the last full run committed.
+
+    Returns (screenings, scraped_at, problem). A non-empty problem means the
+    stored data cannot be trusted and the caller should scrape instead.
+    """
+    if not path.is_file():
+        return [], "", "no stored screenings yet"
+
+    try:
+        stored = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [], "", f"stored screenings unreadable ({type(exc).__name__})"
+
+    scraped_at = stored.get("generated_at", "")
+    rows = stored.get("screenings", [])
+    if not rows:
+        return [], scraped_at, "stored screenings are empty"
+
+    try:
+        age_days = (now - datetime.fromisoformat(scraped_at)).total_seconds() / 86400
+    except (TypeError, ValueError):
+        return [], scraped_at, "stored screenings have no usable timestamp"
+
+    if age_days > max_age_days:
+        return [], scraped_at, f"stored screenings are {age_days:.1f} days old"
+
+    # Showings that have since passed are dropped; nothing in the past matters.
+    screenings = [
+        filmladder.Screening(**row)
+        for row in rows
+        if in_window(row.get("start", ""), days_ahead, now)
+    ]
+    if not screenings:
+        return [], scraped_at, "no stored screenings are still upcoming"
+
+    return screenings, scraped_at, ""
+
+
 def _force_utf8_output() -> None:
     """Windows consoles default to cp1252, and film titles are not ASCII
     (Amélie, Paisà, La jetée). Without this the job crashes when it prints
@@ -83,6 +124,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--no-notify", action="store_true")
     parser.add_argument("--notify-now", action="store_true", help="send immediately")
     parser.add_argument("--dry-run", action="store_true", help="do not write data/")
+    parser.add_argument(
+        "--list-only",
+        action="store_true",
+        help="re-read the Letterboxd list and re-match the screenings already "
+        "stored in data/, without contacting any cinema listing source",
+    )
     args = parser.parse_args(argv)
 
     settings = load_json(CONFIG / "settings.json")
@@ -100,6 +147,27 @@ def main(argv: list[str] | None = None) -> int:
     now = datetime.now(AMSTERDAM)
     problems: list[str] = []
     source_status: dict[str, dict] = {}
+    screenings_path = DATA / "screenings.json"
+
+    # In list-only mode re-use what the last full run stored, but only if it is
+    # recent enough to still describe what is playing.
+    reused = False
+    screenings: list[filmladder.Screening] = []
+    scraped_at = ""
+    if args.list_only:
+        max_age = settings.get("max_stored_age_days", 3)
+        screenings, scraped_at, stale = load_stored_screenings(
+            screenings_path, now, settings["days_ahead"], max_age
+        )
+        if stale:
+            print(f"Cannot re-use stored screenings: {stale}", file=sys.stderr)
+            print("Falling back to a full scrape.", file=sys.stderr)
+        else:
+            reused = True
+            print(
+                f"Re-using {len(screenings)} stored screenings from {scraped_at}",
+                file=sys.stderr,
+            )
 
     with Fetcher(
         settings["user_agent"], settings.get("request_delay_seconds", 3)
@@ -110,26 +178,31 @@ def main(argv: list[str] | None = None) -> int:
         if not films:
             problems.append("watchlist is empty")
 
-        print(f"Collecting listings for {len(cities)} cities...", file=sys.stderr)
-        screenings = []
-        ok_cities = 0
-        for city in cities:
-            slug = city["city"]
-            try:
-                found = filmladder.fetch_city(slug, fetcher)
-            except Exception as exc:  # noqa: BLE001
-                print(f"  {slug:14} FAILED {type(exc).__name__}", file=sys.stderr)
-                problems.append(f"{slug}: {type(exc).__name__}")
-                continue
-            ok_cities += 1
-            kept = [s for s in found if in_window(s.start, settings["days_ahead"], now)]
-            screenings.extend(kept)
-            print(f"  {slug:14} {len(kept):>5} showtimes in window", file=sys.stderr)
+        ok_cities = len(cities) if reused else 0
+        if not reused:
+            print(f"Collecting listings for {len(cities)} cities...", file=sys.stderr)
+            for city in cities:
+                slug = city["city"]
+                try:
+                    found = filmladder.fetch_city(slug, fetcher)
+                except Exception as exc:  # noqa: BLE001
+                    print(f"  {slug:14} FAILED {type(exc).__name__}", file=sys.stderr)
+                    problems.append(f"{slug}: {type(exc).__name__}")
+                    continue
+                ok_cities += 1
+                kept = [
+                    s for s in found if in_window(s.start, settings["days_ahead"], now)
+                ]
+                screenings.extend(kept)
+                print(f"  {slug:14} {len(kept):>5} showtimes in window", file=sys.stderr)
+            scraped_at = now.isoformat()
 
     source_status["filmladder"] = {
         "cities_requested": len(cities),
         "cities_ok": ok_cities,
         "screenings": len(screenings),
+        "scraped_at": scraped_at,
+        "reused": reused,
         "ok": ok_cities > 0 and len(screenings) > 0,
     }
     if ok_cities and not screenings:
@@ -195,6 +268,10 @@ def main(argv: list[str] | None = None) -> int:
         "problems": problems,
         "watchlist_count": len(films),
         "screenings_count": len(screenings),
+        # When the cinema listings were last actually fetched, which in a
+        # list-only run is older than generated_at.
+        "screenings_scraped_at": scraped_at,
+        "mode": "list-only" if reused else "full",
         # The page lists these under the filters so it is clear what was searched for.
         "watchlist": [
             {**f.to_dict(), "showing": f.slug in showing_slugs} for f in films
@@ -232,7 +309,20 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     write_json(DATA / "watchlist.json", [f.to_dict() for f in films])
-    write_json(DATA / "screenings.json", [s.to_dict() for s in screenings])
+    if not reused:
+        # Only a real scrape rewrites this. A list-only run would otherwise
+        # discard the showings it filtered out as already past, shrinking the
+        # stored set a little more on every refresh.
+        write_json(
+            screenings_path,
+            {
+                "generated_at": scraped_at,
+                "days_ahead": settings["days_ahead"],
+                "cities": [c["city"] for c in cities],
+                "count": len(screenings),
+                "screenings": [s.to_dict() for s in screenings],
+            },
+        )
     write_json(previous_path, payload)
     print(f"\nWrote {DATA / 'matches.json'}", file=sys.stderr)
 

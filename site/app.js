@@ -29,6 +29,7 @@
     recommended: document.getElementById("recommended"),
     recommendedList: document.getElementById("recommended-list"),
     refresh: document.getElementById("refresh"),
+    rescan: document.getElementById("rescan"),
     refreshStatus: document.getElementById("refresh-status"),
     tokenField: document.getElementById("token-field"),
     tokenState: document.getElementById("token-state"),
@@ -297,15 +298,19 @@
     }
   }
 
-  function renderStatus() {
-    const when = payload.generated_at
-      ? new Intl.DateTimeFormat("en-GB", {
-          timeZone: TZ, dateStyle: "medium", timeStyle: "short",
-        }).format(new Date(payload.generated_at))
-      : "unknown";
+  function stamp(iso) {
+    if (!iso) return "unknown";
+    return new Intl.DateTimeFormat("en-GB", {
+      timeZone: TZ, dateStyle: "medium", timeStyle: "short",
+    }).format(new Date(iso));
+  }
 
+  function renderStatus() {
     const lines = [
-      `Last updated ${when} · ${payload.preset_label || payload.preset || ""}`,
+      `List checked ${stamp(payload.generated_at)} · ` +
+        `${payload.preset_label || payload.preset || ""}`,
+      `Cinema listings from ${stamp(payload.screenings_scraped_at)}` +
+        (payload.mode === "list-only" ? " (re-used)" : ""),
       `${payload.watchlist_count ?? "?"} films on the list · ` +
         `${payload.screenings_count ?? "?"} screenings scanned`,
     ];
@@ -412,7 +417,7 @@
     return (await r.json()).generated_at || "";
   }
 
-  async function startRefresh() {
+  async function startRefresh(mode) {
     const token = getToken();
     const repo = repoSlug();
 
@@ -433,7 +438,13 @@
 
     const before = payload.generated_at || "";
     el.refresh.disabled = true;
-    status("Starting the job on GitHub…", "working");
+    el.rescan.disabled = true;
+    status(
+      mode === "full"
+        ? "Starting a full re-scan of every cinema…"
+        : "Re-reading your list…",
+      "working"
+    );
 
     try {
       const res = await fetch(
@@ -447,7 +458,7 @@
             "X-GitHub-Api-Version": "2022-11-28",
             "Content-Type": "application/json",
           },
-          body: JSON.stringify({ ref: "main" }),
+          body: JSON.stringify({ ref: "main", inputs: { mode } }),
         }
       );
 
@@ -461,21 +472,23 @@
       }
     } catch (err) {
       el.refresh.disabled = false;
+      el.rescan.disabled = false;
       status(`Could not start the job: ${err.message}`, "problem");
       return;
     }
 
-    await waitForNewData(before);
+    await waitForNewData(before, mode);
   }
 
-  async function waitForNewData(before) {
+  async function waitForNewData(before, mode) {
     const started = Date.now();
+    const expect = mode === "full" ? "a few minutes" : "a minute or two";
 
     while (Date.now() - started < POLL_LIMIT_MS) {
       const mins = Math.floor((Date.now() - started) / 60000);
       const secs = Math.floor(((Date.now() - started) % 60000) / 1000);
       status(
-        `Running on GitHub — scraping takes a few minutes. ` +
+        `Running on GitHub — takes ${expect}. ` +
           `Waiting ${mins}:${String(secs).padStart(2, "0")}…`,
         "working"
       );
@@ -495,6 +508,7 @@
     }
 
     el.refresh.disabled = false;
+    el.rescan.disabled = false;
     status(
       "Still running after 10 minutes. Check the Actions tab on GitHub, " +
         "then reload this page.",
@@ -551,7 +565,8 @@
       renderRecommendations();
     });
 
-    el.refresh.addEventListener("click", startRefresh);
+    el.refresh.addEventListener("click", () => startRefresh("quick"));
+    el.rescan.addEventListener("click", () => startRefresh("full"));
 
     el.tokenSave.addEventListener("click", () => {
       const value = el.token.value.trim();

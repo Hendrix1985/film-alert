@@ -15,7 +15,9 @@ sys.path.insert(0, str(ROOT))
 from filmalert.match import normalise  # noqa: E402
 
 watchlist = json.loads((ROOT / "data" / "watchlist.json").read_text(encoding="utf-8"))
-screenings = json.loads((ROOT / "data" / "screenings.json").read_text(encoding="utf-8"))
+screenings = json.loads(
+    (ROOT / "data" / "screenings.json").read_text(encoding="utf-8")
+)["screenings"]
 matches = json.loads((ROOT / "data" / "matches.json").read_text(encoding="utf-8"))
 
 matched_slugs = {m["film"]["slug"] for m in matches["matches"]}

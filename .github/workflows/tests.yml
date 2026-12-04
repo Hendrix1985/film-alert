@@ -22,4 +22,5 @@ jobs:
       # so they never touch the network.
       - run: python tests/test_match.py
       - run: python tests/test_recommend.py
+      - run: python tests/test_stored.py
       - run: python tests/test_notify.py
