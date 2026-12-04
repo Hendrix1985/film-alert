@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:38:36.705337+01:00",
+  "generated_at": "2026-12-04T12:47:37.718509+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,7 +112,7 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7482,
+      "screenings": 7459,
       "scraped_at": "2026-12-04T12:15:57.872210+01:00",
       "reused": true,
       "ok": true
@@ -120,7 +120,7 @@
   },
   "problems": [],
   "watchlist_count": 17,
-  "screenings_count": 7482,
+  "screenings_count": 7459,
   "screenings_scraped_at": "2026-12-04T12:15:57.872210+01:00",
   "mode": "list-only",
   "watchlist": [
