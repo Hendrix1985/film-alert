@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:14:54.796237+01:00",
+  "generated_at": "2026-12-04T13:18:11.257479+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,17 +112,17 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7409,
-      "scraped_at": "2026-12-04T12:15:57.872210+01:00",
-      "reused": true,
+      "screenings": 7395,
+      "scraped_at": "2026-12-04T13:18:11.257479+01:00",
+      "reused": false,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 18,
-  "screenings_count": 7409,
-  "screenings_scraped_at": "2026-12-04T12:15:57.872210+01:00",
-  "mode": "list-only",
+  "screenings_count": 7395,
+  "screenings_scraped_at": "2026-12-04T13:18:11.257479+01:00",
+  "mode": "full",
   "watchlist": [
     {
       "title": "The Tree of Life",
