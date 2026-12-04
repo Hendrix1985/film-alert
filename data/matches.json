@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T10:48:40.013105+01:00",
+  "generated_at": "2026-12-04T11:23:26.490515+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
-  "repo": "",
+  "repo": "Hendrix1985/film-alert",
   "workflow": "weekly.yml",
   "days_ahead": 14,
   "cities": [
@@ -112,13 +112,13 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7643,
+      "screenings": 7557,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 10,
-  "screenings_count": 7643,
+  "screenings_count": 7557,
   "watchlist": [
     {
       "title": "The Tree of Life",
@@ -347,14 +347,6 @@
         "slug": "lord-of-the-rings-the-fellowship-of-the-ring"
       },
       "showings": [
-        {
-          "cinema": "Pathé Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-04T11:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229709128",
-          "source": "filmladder"
-        },
         {
           "cinema": "Pathé Zwolle",
           "city": "Zwolle",
