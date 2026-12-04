@@ -60,9 +60,45 @@
     "letterboxd": "https://letterboxd.com/film/persona/"
   },
   {
-    "title": "Donnie Darko",
-    "year": 2001,
-    "slug": "donnie-darko",
-    "letterboxd": "https://letterboxd.com/film/donnie-darko/"
+    "title": "Singin' in the Rain",
+    "year": 1952,
+    "slug": "singin-in-the-rain",
+    "letterboxd": "https://letterboxd.com/film/singin-in-the-rain/"
+  },
+  {
+    "title": "The Young Girls of Rochefort",
+    "year": 1967,
+    "slug": "the-young-girls-of-rochefort",
+    "letterboxd": "https://letterboxd.com/film/the-young-girls-of-rochefort/"
+  },
+  {
+    "title": "All About Eve",
+    "year": 1950,
+    "slug": "all-about-eve",
+    "letterboxd": "https://letterboxd.com/film/all-about-eve/"
+  },
+  {
+    "title": "Anatomy of a Murder",
+    "year": 1959,
+    "slug": "anatomy-of-a-murder",
+    "letterboxd": "https://letterboxd.com/film/anatomy-of-a-murder/"
+  },
+  {
+    "title": "Rio Bravo",
+    "year": 1959,
+    "slug": "rio-bravo",
+    "letterboxd": "https://letterboxd.com/film/rio-bravo/"
+  },
+  {
+    "title": "It's a Wonderful Life",
+    "year": 1946,
+    "slug": "its-a-wonderful-life",
+    "letterboxd": "https://letterboxd.com/film/its-a-wonderful-life/"
+  },
+  {
+    "title": "Being There",
+    "year": 1979,
+    "slug": "being-there",
+    "letterboxd": "https://letterboxd.com/film/being-there/"
   }
 ]
