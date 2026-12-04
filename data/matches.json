@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:02:16.372304+01:00",
+  "generated_at": "2026-12-04T12:12:33.533256+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,13 +112,13 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7517,
+      "screenings": 7508,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 10,
-  "screenings_count": 7517,
+  "screenings_count": 7508,
   "watchlist": [
     {
       "title": "The Tree of Life",
@@ -294,7 +294,7 @@
           "source": "filmladder"
         }
       ],
-      "new": true
+      "new": false
     }
   ],
   "recommendations": [
@@ -1646,33 +1646,6 @@
     },
     {
       "film": {
-        "title": "The Terminator",
-        "year": 1984,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/The%20Terminator%201984/",
-        "slug": "terminator"
-      },
-      "showings": [
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-04T12:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633178",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T10:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633231",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
         "title": "Yi Yi",
         "year": 2000,
         "rating": 8.1,
@@ -1802,6 +1775,25 @@
           "travel_min": 35,
           "start": "2026-12-06T20:30:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229702907",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "The Terminator",
+        "year": 1984,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/The%20Terminator%201984/",
+        "slug": "terminator"
+      },
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T10:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633231",
           "source": "filmladder"
         }
       ]
