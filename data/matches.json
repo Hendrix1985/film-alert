@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:15:53.916628+01:00",
+  "generated_at": "2026-12-04T12:17:28.831688+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -569,7 +569,7 @@
           "source": "filmladder"
         }
       ],
-      "new": true
+      "new": false
     },
     {
       "film": {
