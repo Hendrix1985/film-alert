@@ -65,7 +65,17 @@ def in_window(start: str, days_ahead: int, now: datetime) -> bool:
     return now <= when <= now + timedelta(days=days_ahead)
 
 
+def _force_utf8_output() -> None:
+    """Windows consoles default to cp1252, and film titles are not ASCII
+    (Amélie, Paisà, La jetée). Without this the job crashes when it prints
+    its results - after all the scraping work is done."""
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
+
 def main(argv: list[str] | None = None) -> int:
+    _force_utf8_output()
     parser = argparse.ArgumentParser(prog="film-alert")
     parser.add_argument("--preset", default=None, help="region preset to use")
     parser.add_argument("--max-travel", type=int, default=None)
@@ -173,6 +183,9 @@ def main(argv: list[str] | None = None) -> int:
         "preset": preset_name,
         "preset_label": preset["label"],
         "list_url": settings["letterboxd_list_url"],
+        # Lets the page's Refresh button find the workflow to re-run.
+        "repo": os.environ.get("GITHUB_REPOSITORY", settings.get("repo", "")),
+        "workflow": "weekly.yml",
         "days_ahead": settings["days_ahead"],
         "cities": [
             {"city": c["city"], "label": c["label"], "travel_min": c["travel_min"]}

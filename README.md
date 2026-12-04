@@ -137,17 +137,50 @@ next to the ones currently showing, and links each to its Letterboxd page.
 
 ## Deploying
 
-1. Push this repo to GitHub (public, so Pages is free).
-2. **Settings → Pages → Source: GitHub Actions.**
-3. **Settings → Secrets and variables → Actions → New repository secret:**
-   `NTFY_TOPIC` = `film-alert-` plus ~20 random characters. The long name is the
-   only thing keeping the topic private.
-4. **Actions → Weekly film alert → Run workflow** to test it.
-5. Subscribe to the same topic in the ntfy Android app, then open the Pages URL
-   on the phone and *Add to Home screen*.
+1. Create an **empty public** repository on GitHub called `film-alert`
+   (public, so Pages is free). Do not add a README or .gitignore.
+2. Push:
+
+   ```bash
+   git remote add origin https://github.com/<you>/film-alert.git
+   git push -u origin main
+   ```
+
+3. **Settings → Pages → Source: GitHub Actions.**
+4. **Actions → Weekly film alert → Run workflow.** The first run populates the
+   page and publishes it at `https://<you>.github.io/film-alert/`.
 
 The job commits `data/` on every run, which also keeps GitHub from pausing the
-cron after 60 days of inactivity.
+cron after 60 days of inactivity. Those commits use `GITHUB_TOKEN`, which by
+design does not re-trigger workflows, so there is no loop.
+
+### Notifications are optional
+
+Nothing needs to be configured for the push. If the `NTFY_TOPIC` secret is not
+set, the job logs `NTFY_TOPIC not set; skipping push` and carries on. Set the
+secret later if you ever want the Tuesday notification.
+
+## Refreshing from the phone
+
+The **Refresh** button re-runs the job on GitHub: it re-reads the Letterboxd list
+and re-checks every cinema, then reloads the page when the new data is published.
+A run takes a few minutes.
+
+It needs a GitHub token, because starting a workflow is a write action:
+
+1. GitHub → **Settings → Developer settings → Personal access tokens →
+   Fine-grained tokens → Generate new token.**
+2. **Repository access:** Only select repositories → `film-alert`.
+3. **Permissions → Repository permissions → Actions: Read and write.** Nothing else.
+4. Set an expiry you are comfortable with, generate, and copy it.
+5. On the page: **Filters → Refresh access**, paste, **Save**.
+
+The token is kept in that browser's `localStorage` only. It is never part of the
+page, so visitors to the public site cannot see it — but anyone with that unlocked
+phone could, which is why the token is scoped to one repository and one permission.
+**Forget this token** removes it; *Reset filters* deliberately does not.
+
+Without a token the page still works; Refresh just explains what is missing.
 
 ## Still open
 

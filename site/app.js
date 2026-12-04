@@ -4,7 +4,11 @@
   "use strict";
 
   const STORE = "film-alert.settings.v1";
+  // Kept out of STORE so "Reset filters" cannot wipe it.
+  const TOKEN_STORE = "film-alert.github-token";
   const TZ = "Europe/Amsterdam";
+  const POLL_EVERY_MS = 10000;
+  const POLL_LIMIT_MS = 10 * 60 * 1000;
 
   const el = {
     summary: document.getElementById("summary"),
@@ -24,6 +28,13 @@
     showRecs: document.getElementById("show-recs"),
     recommended: document.getElementById("recommended"),
     recommendedList: document.getElementById("recommended-list"),
+    refresh: document.getElementById("refresh"),
+    refreshStatus: document.getElementById("refresh-status"),
+    tokenField: document.getElementById("token-field"),
+    tokenState: document.getElementById("token-state"),
+    token: document.getElementById("token"),
+    tokenSave: document.getElementById("token-save"),
+    tokenClear: document.getElementById("token-clear"),
   };
 
   let payload = null;
@@ -353,6 +364,149 @@
     return n;
   }
 
+  /* ---------- refresh ---------- */
+
+  function getToken() {
+    try {
+      return localStorage.getItem(TOKEN_STORE) || "";
+    } catch {
+      return "";
+    }
+  }
+
+  function setToken(value) {
+    try {
+      if (value) localStorage.setItem(TOKEN_STORE, value);
+      else localStorage.removeItem(TOKEN_STORE);
+    } catch {
+      /* ignore */
+    }
+    syncTokenState();
+  }
+
+  function syncTokenState() {
+    const has = !!getToken();
+    el.tokenState.textContent = has ? "(saved)" : "(not set)";
+    el.token.value = "";
+    el.token.placeholder = has ? "replace the saved token…" : "github_pat_…";
+  }
+
+  // "owner/repo" from the job, or inferred from a github.io URL.
+  function repoSlug() {
+    if (payload && payload.repo) return payload.repo;
+    const m = location.hostname.match(/^([^.]+)\.github\.io$/i);
+    if (!m) return "";
+    const first = location.pathname.split("/").filter(Boolean)[0];
+    return first ? `${m[1]}/${first}` : "";
+  }
+
+  function status(text, kind) {
+    el.refreshStatus.hidden = !text;
+    el.refreshStatus.textContent = text || "";
+    el.refreshStatus.className = "refresh-status" + (kind ? ` ${kind}` : "");
+  }
+
+  async function currentStamp() {
+    const r = await fetch(`data/matches.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return (await r.json()).generated_at || "";
+  }
+
+  async function startRefresh() {
+    const token = getToken();
+    const repo = repoSlug();
+
+    if (!repo) {
+      status(
+        "Refresh only works on the published GitHub Pages site, not locally.",
+        "problem"
+      );
+      return;
+    }
+    if (!token) {
+      openSettings();
+      el.tokenField.open = true;
+      el.token.focus();
+      status("Add a GitHub token below to enable refreshing.", "problem");
+      return;
+    }
+
+    const before = payload.generated_at || "";
+    el.refresh.disabled = true;
+    status("Starting the job on GitHub…", "working");
+
+    try {
+      const res = await fetch(
+        `https://api.github.com/repos/${repo}/actions/workflows/` +
+          `${payload.workflow || "weekly.yml"}/dispatches`,
+        {
+          method: "POST",
+          headers: {
+            Accept: "application/vnd.github+json",
+            Authorization: `Bearer ${token}`,
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ ref: "main" }),
+        }
+      );
+
+      if (res.status === 401) throw new Error("the token was rejected (401)");
+      if (res.status === 403) throw new Error("the token lacks Actions write access (403)");
+      if (res.status === 404) {
+        throw new Error(`workflow or repo not found (404) — checked ${repo}`);
+      }
+      if (!res.ok && res.status !== 204) {
+        throw new Error(`GitHub returned ${res.status}`);
+      }
+    } catch (err) {
+      el.refresh.disabled = false;
+      status(`Could not start the job: ${err.message}`, "problem");
+      return;
+    }
+
+    await waitForNewData(before);
+  }
+
+  async function waitForNewData(before) {
+    const started = Date.now();
+
+    while (Date.now() - started < POLL_LIMIT_MS) {
+      const mins = Math.floor((Date.now() - started) / 60000);
+      const secs = Math.floor(((Date.now() - started) % 60000) / 1000);
+      status(
+        `Running on GitHub — scraping takes a few minutes. ` +
+          `Waiting ${mins}:${String(secs).padStart(2, "0")}…`,
+        "working"
+      );
+
+      await new Promise((r) => setTimeout(r, POLL_EVERY_MS));
+
+      try {
+        const stamp = await currentStamp();
+        if (stamp && stamp !== before) {
+          status("Updated. Reloading…", "ok");
+          location.reload();
+          return;
+        }
+      } catch {
+        /* Pages redeploys mid-run; keep waiting. */
+      }
+    }
+
+    el.refresh.disabled = false;
+    status(
+      "Still running after 10 minutes. Check the Actions tab on GitHub, " +
+        "then reload this page.",
+      "problem"
+    );
+  }
+
+  function openSettings() {
+    el.settings.hidden = false;
+    el.toggle.setAttribute("aria-expanded", "true");
+  }
+
   /* ---------- controls ---------- */
 
   function syncControls() {
@@ -397,6 +551,23 @@
       renderRecommendations();
     });
 
+    el.refresh.addEventListener("click", startRefresh);
+
+    el.tokenSave.addEventListener("click", () => {
+      const value = el.token.value.trim();
+      if (!value) {
+        status("Paste a token first.", "problem");
+        return;
+      }
+      setToken(value);
+      status("Token saved. Tap Refresh to re-check.", "ok");
+    });
+
+    el.tokenClear.addEventListener("click", () => {
+      setToken("");
+      status("Token forgotten.", "");
+    });
+
     el.reset.addEventListener("click", () => {
       settings = {};
       saveSettings();
@@ -416,6 +587,7 @@
     .then((json) => {
       payload = json;
       syncControls();
+      syncTokenState();
       renderCities();
       renderWatchlist();
       wire();

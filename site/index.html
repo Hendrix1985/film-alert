@@ -16,10 +16,16 @@
 <header class="top">
   <div class="top-row">
     <h1>Film Alert</h1>
-    <button id="settings-toggle" class="icon-button" aria-expanded="false"
-            aria-controls="settings" title="Settings">Filters</button>
+    <div class="top-actions">
+      <button id="refresh" class="icon-button" title="Re-read the list and check again">
+        Refresh
+      </button>
+      <button id="settings-toggle" class="icon-button" aria-expanded="false"
+              aria-controls="settings" title="Settings">Filters</button>
+    </div>
   </div>
   <p id="summary" class="summary">Loading…</p>
+  <p id="refresh-status" class="refresh-status" hidden></p>
 </header>
 
 <section id="settings" class="settings" hidden>
@@ -57,6 +63,27 @@
       <span>Show other classics nearby</span>
     </label>
   </div>
+
+  <details class="field" id="token-field">
+    <summary>Refresh access <span id="token-state" class="count"></span></summary>
+    <p class="hint">
+      Refreshing re-runs the job on GitHub: it re-reads your Letterboxd list and
+      checks the cinemas again. That needs a GitHub token with permission to start
+      the workflow.
+    </p>
+    <p class="hint">
+      Make a <strong>fine-grained</strong> token on GitHub under
+      <em>Settings → Developer settings → Personal access tokens</em>, limited to
+      this one repository, with <strong>Actions: Read and write</strong> and nothing
+      else. It is stored only in this browser and is never part of the page.
+    </p>
+    <div class="token-row">
+      <input type="password" id="token" placeholder="github_pat_…" autocomplete="off"
+             spellcheck="false">
+      <button id="token-save" class="icon-button">Save</button>
+    </div>
+    <button id="token-clear" class="text-button">Forget this token</button>
+  </details>
 
   <button id="reset" class="text-button">Reset filters</button>
 </section>

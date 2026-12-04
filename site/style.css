@@ -76,6 +76,43 @@ h1::before {
   cursor: pointer;
 }
 
+.top-actions { display: flex; gap: 8px; flex: none; }
+
+.icon-button:disabled { opacity: 0.5; cursor: default; }
+
+.refresh-status {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.refresh-status.working { color: var(--accent); }
+.refresh-status.ok { color: var(--new); }
+.refresh-status.problem { color: var(--check); }
+
+.token-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.token-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 0.8125rem;
+}
+
+.token-row input:focus {
+  outline: none;
+  border-color: var(--accent-dim);
+}
+
 .icon-button[aria-expanded="true"] {
   background: var(--accent);
   border-color: var(--accent);
