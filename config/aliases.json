@@ -1,0 +1,10 @@
+{
+  "_comment": "Manual title fixes. 'map' forces a cinema title onto a watchlist film slug; 'block' prevents a wrong match. Keys are matched after normalisation (lowercase, no accents, no punctuation).",
+  "map": {
+    "se7en": "se7en",
+    "seven": "se7en"
+  },
+  "block": {
+    "_example": "suspiria-2018"
+  }
+}

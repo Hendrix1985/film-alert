@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Full scraped pages kept for ad-hoc inspection. Trimmed, committed versions
+# live in tests/fixtures/ (see scripts/make_fixture.py).
+tests/samples/
+
+# Staged copy of data/matches.json for local serving; the workflow recreates it.
+site/data/
+
+# Intermediate dump of every screening found (~2.4 MB, rewritten every run).
+# Nothing reads it but the local diagnostics, and committing it weekly would add
+# ~120 MB of history a year. matches.json and watchlist.json are small and are
+# committed, which is what keeps the scheduled job from being paused.
+data/screenings.json

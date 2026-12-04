@@ -1,0 +1,5 @@
+httpx==0.28.1
+beautifulsoup4==4.12.3
+rapidfuzz==3.10.1
+# zoneinfo has no IANA database on Windows; tzdata supplies it.
+tzdata==2024.2

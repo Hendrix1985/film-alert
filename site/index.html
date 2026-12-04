@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161a">
+<title>Film Alert</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Film Alert">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <h1>Film Alert</h1>
+    <button id="settings-toggle" class="icon-button" aria-expanded="false"
+            aria-controls="settings" title="Settings">Filters</button>
+  </div>
+  <p id="summary" class="summary">Loading…</p>
+</header>
+
+<section id="settings" class="settings" hidden>
+  <div class="field">
+    <label for="travel">Max travel time
+      <output id="travel-out">60 min</output>
+    </label>
+    <input type="range" id="travel" min="0" max="90" step="5" value="60">
+  </div>
+
+  <div class="field">
+    <label for="days">How far ahead
+      <output id="days-out">14 days</output>
+    </label>
+    <input type="range" id="days" min="1" max="28" step="1" value="14">
+  </div>
+
+  <details class="field">
+    <summary>Cities</summary>
+    <div id="cities" class="cities"></div>
+  </details>
+
+  <button id="reset" class="text-button">Reset filters</button>
+</section>
+
+<main id="results" class="results" aria-live="polite"></main>
+
+<footer id="status" class="status"></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

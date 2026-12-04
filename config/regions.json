@@ -1,0 +1,34 @@
+{
+  "_comment": "travel_min = approximate train time from the preset's base station, taken from the build document and NOT yet verified in the NS journey planner (build step 4). city = Filmladder city slug; all slugs below were confirmed to exist on filmladder.nl.",
+  "presets": {
+    "amersfoort": {
+      "label": "Amersfoort (home)",
+      "base": "Amersfoort Centraal",
+      "default_max_travel_min": 60,
+      "cities": [
+        { "city": "amersfoort", "label": "Amersfoort", "travel_min": 0 },
+        { "city": "soest", "label": "Soest", "travel_min": 12 },
+        { "city": "utrecht", "label": "Utrecht", "travel_min": 15 },
+        { "city": "bussum", "label": "Bussum", "travel_min": 18 },
+        { "city": "hilversum", "label": "Hilversum", "travel_min": 20 },
+        { "city": "harderwijk", "label": "Harderwijk", "travel_min": 20 },
+        { "city": "houten", "label": "Houten", "travel_min": 25 },
+        { "city": "apeldoorn", "label": "Apeldoorn", "travel_min": 30 },
+        { "city": "amsterdam", "label": "Amsterdam", "travel_min": 35 },
+        { "city": "zwolle", "label": "Zwolle", "travel_min": 35 },
+        { "city": "almere", "label": "Almere", "travel_min": 40 },
+        { "city": "ede", "label": "Ede", "travel_min": 40 },
+        { "city": "amstelveen", "label": "Amstelveen", "travel_min": 45 },
+        { "city": "diemen", "label": "Diemen", "travel_min": 45 },
+        { "city": "deventer", "label": "Deventer", "travel_min": 45 },
+        { "city": "gouda", "label": "Gouda", "travel_min": 45 },
+        { "city": "woerden", "label": "Woerden", "travel_min": 45 },
+        { "city": "arnhem", "label": "Arnhem", "travel_min": 58 },
+        { "city": "haarlem", "label": "Haarlem", "travel_min": 60 },
+        { "city": "leiden", "label": "Leiden", "travel_min": 60 },
+        { "city": "den-haag", "label": "Den Haag", "travel_min": 65 },
+        { "city": "rotterdam", "label": "Rotterdam", "travel_min": 65 }
+      ]
+    }
+  }
+}

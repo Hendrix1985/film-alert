@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Film Alert">
+  <rect width="512" height="512" rx="104" fill="#14161a"/>
+  <!-- film strip -->
+  <rect x="128" y="96" width="256" height="320" rx="20" fill="#23272f"/>
+  <g fill="#14161a">
+    <rect x="148" y="124" width="30" height="34" rx="7"/>
+    <rect x="148" y="182" width="30" height="34" rx="7"/>
+    <rect x="148" y="240" width="30" height="34" rx="7"/>
+    <rect x="148" y="298" width="30" height="34" rx="7"/>
+    <rect x="148" y="356" width="30" height="34" rx="7"/>
+    <rect x="334" y="124" width="30" height="34" rx="7"/>
+    <rect x="334" y="182" width="30" height="34" rx="7"/>
+    <rect x="334" y="240" width="30" height="34" rx="7"/>
+    <rect x="334" y="298" width="30" height="34" rx="7"/>
+    <rect x="334" y="356" width="30" height="34" rx="7"/>
+  </g>
+  <!-- frame window -->
+  <rect x="196" y="150" width="120" height="212" rx="12" fill="#1c1f25"/>
+  <!-- alert dot -->
+  <circle cx="256" cy="256" r="58" fill="#f2c14e"/>
+</svg>

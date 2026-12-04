@@ -1,0 +1,72 @@
+name: Weekly film alert
+
+on:
+  schedule:
+    # Tuesday 06:00 UTC (07:00 NL winter, 08:00 NL summer). GitHub may start
+    # late; ntfy holds the push until 12:00 Amsterdam time regardless.
+    - cron: "0 6 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit data/ each run (this also keeps the cron alive)
+  pages: write
+  id-token: write
+
+concurrency:
+  group: film-alert
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: |
+          python tests/test_match.py
+          python tests/test_notify.py
+
+      - name: Collect listings, match and notify
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python -m filmalert.main
+
+      - name: Commit data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "data: weekly update $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Stage data for the page
+        run: |
+          mkdir -p site/data
+          cp data/matches.json site/data/matches.json
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

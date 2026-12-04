@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-04T10:06:17.134193+01:00",
+  "preset": "amersfoort",
+  "preset_label": "Amersfoort (home)",
+  "days_ahead": 14,
+  "cities": [
+    {
+      "city": "amersfoort",
+      "label": "Amersfoort",
+      "travel_min": 0
+    },
+    {
+      "city": "soest",
+      "label": "Soest",
+      "travel_min": 12
+    },
+    {
+      "city": "utrecht",
+      "label": "Utrecht",
+      "travel_min": 15
+    },
+    {
+      "city": "bussum",
+      "label": "Bussum",
+      "travel_min": 18
+    },
+    {
+      "city": "hilversum",
+      "label": "Hilversum",
+      "travel_min": 20
+    },
+    {
+      "city": "harderwijk",
+      "label": "Harderwijk",
+      "travel_min": 20
+    },
+    {
+      "city": "houten",
+      "label": "Houten",
+      "travel_min": 25
+    },
+    {
+      "city": "apeldoorn",
+      "label": "Apeldoorn",
+      "travel_min": 30
+    },
+    {
+      "city": "amsterdam",
+      "label": "Amsterdam",
+      "travel_min": 35
+    },
+    {
+      "city": "zwolle",
+      "label": "Zwolle",
+      "travel_min": 35
+    },
+    {
+      "city": "almere",
+      "label": "Almere",
+      "travel_min": 40
+    },
+    {
+      "city": "ede",
+      "label": "Ede",
+      "travel_min": 40
+    },
+    {
+      "city": "amstelveen",
+      "label": "Amstelveen",
+      "travel_min": 45
+    },
+    {
+      "city": "diemen",
+      "label": "Diemen",
+      "travel_min": 45
+    },
+    {
+      "city": "deventer",
+      "label": "Deventer",
+      "travel_min": 45
+    },
+    {
+      "city": "gouda",
+      "label": "Gouda",
+      "travel_min": 45
+    },
+    {
+      "city": "woerden",
+      "label": "Woerden",
+      "travel_min": 45
+    },
+    {
+      "city": "arnhem",
+      "label": "Arnhem",
+      "travel_min": 58
+    },
+    {
+      "city": "haarlem",
+      "label": "Haarlem",
+      "travel_min": 60
+    },
+    {
+      "city": "leiden",
+      "label": "Leiden",
+      "travel_min": 60
+    }
+  ],
+  "sources": {
+    "filmladder": {
+      "cities_requested": 20,
+      "cities_ok": 20,
+      "screenings": 7690,
+      "ok": true
+    }
+  },
+  "problems": [],
+  "watchlist_count": 9,
+  "screenings_count": 7690,
+  "matches": [
+    {
+      "film": {
+        "title": "The Tree of Life",
+        "year": 2011,
+        "letterboxd": "https://letterboxd.com/film/the-tree-of-life-2011/",
+        "slug": "the-tree-of-life-2011"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633198",
+          "source": "filmladder"
+        }
+      ],
+      "new": false
+    }
+  ]
+}
