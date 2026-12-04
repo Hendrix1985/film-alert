@@ -58,5 +58,11 @@
     "year": 1966,
     "slug": "persona",
     "letterboxd": "https://letterboxd.com/film/persona/"
+  },
+  {
+    "title": "Donnie Darko",
+    "year": 2001,
+    "slug": "donnie-darko",
+    "letterboxd": "https://letterboxd.com/film/donnie-darko/"
   }
 ]

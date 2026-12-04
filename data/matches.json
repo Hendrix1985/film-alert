@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:12:33.533256+01:00",
+  "generated_at": "2026-12-04T12:15:53.916628+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,13 +112,13 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7508,
+      "screenings": 7500,
       "ok": true
     }
   },
   "problems": [],
-  "watchlist_count": 10,
-  "screenings_count": 7508,
+  "watchlist_count": 11,
+  "screenings_count": 7500,
   "watchlist": [
     {
       "title": "The Tree of Life",
@@ -189,9 +189,388 @@
       "slug": "persona",
       "letterboxd": "https://letterboxd.com/film/persona/",
       "showing": true
+    },
+    {
+      "title": "Donnie Darko",
+      "year": 2001,
+      "slug": "donnie-darko",
+      "letterboxd": "https://letterboxd.com/film/donnie-darko/",
+      "showing": true
     }
   ],
   "matches": [
+    {
+      "film": {
+        "title": "Donnie Darko",
+        "year": 2001,
+        "letterboxd": "https://letterboxd.com/film/donnie-darko/",
+        "slug": "donnie-darko"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-04T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705767",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-04T16:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229581776",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "FC Hyena",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-04T17:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705058",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-04T17:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705427",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-04T18:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229701984",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-04T18:15:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-04T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633170",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T10:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229581777",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto De Pijp",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T11:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229703112",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229737876",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229538401",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T18:25:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633189",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T18:45:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-05T19:25:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705773",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-05T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705419",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-05T21:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229689688",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229581779",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-06T15:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724682",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto De Pijp",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229703010",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T19:10:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705789",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T20:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229701985",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T20:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633196",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-06T20:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705415",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2026-12-06T20:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229687616",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-06T21:00:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-07T13:00:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-07T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724982",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-07T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633208",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-07T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633206",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-07T21:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229701816",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T12:45:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724966",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633224",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-08T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705434",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633222",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T21:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229538399",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T10:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633240",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T12:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705823",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T15:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229581781",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto VU",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229702635",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "FC Hyena",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T16:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229705024",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T18:10:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633239",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto De Pijp",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229703045",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T21:30:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T18:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633275",
+          "source": "filmladder"
+        }
+      ],
+      "new": true
+    },
     {
       "film": {
         "title": "The Tree of Life",
