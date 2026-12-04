@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:47:37.718509+01:00",
+  "generated_at": "2026-12-04T13:14:54.796237+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,15 +112,15 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7459,
+      "screenings": 7409,
       "scraped_at": "2026-12-04T12:15:57.872210+01:00",
       "reused": true,
       "ok": true
     }
   },
   "problems": [],
-  "watchlist_count": 17,
-  "screenings_count": 7459,
+  "watchlist_count": 18,
+  "screenings_count": 7409,
   "screenings_scraped_at": "2026-12-04T12:15:57.872210+01:00",
   "mode": "list-only",
   "watchlist": [
@@ -237,10 +237,17 @@
       "showing": false
     },
     {
-      "title": "Being There",
-      "year": 1979,
-      "slug": "being-there",
-      "letterboxd": "https://letterboxd.com/film/being-there/",
+      "title": "Aliens",
+      "year": 1986,
+      "slug": "aliens",
+      "letterboxd": "https://letterboxd.com/film/aliens/",
+      "showing": false
+    },
+    {
+      "title": "Mirror",
+      "year": 1975,
+      "slug": "mirror",
+      "letterboxd": "https://letterboxd.com/film/mirror/",
       "showing": false
     }
   ],

@@ -96,9 +96,15 @@
     "letterboxd": "https://letterboxd.com/film/its-a-wonderful-life/"
   },
   {
-    "title": "Being There",
-    "year": 1979,
-    "slug": "being-there",
-    "letterboxd": "https://letterboxd.com/film/being-there/"
+    "title": "Aliens",
+    "year": 1986,
+    "slug": "aliens",
+    "letterboxd": "https://letterboxd.com/film/aliens/"
+  },
+  {
+    "title": "Mirror",
+    "year": 1975,
+    "slug": "mirror",
+    "letterboxd": "https://letterboxd.com/film/mirror/"
   }
 ]
