@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:23:26.490515+01:00",
+  "generated_at": "2026-12-04T12:02:16.372304+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,13 +112,13 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 7557,
+      "screenings": 7517,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 10,
-  "screenings_count": 7557,
+  "screenings_count": 7517,
   "watchlist": [
     {
       "title": "The Tree of Life",
@@ -184,138 +184,14 @@
       "showing": false
     },
     {
-      "title": "The Devils",
-      "year": 1971,
-      "slug": "the-devils",
-      "letterboxd": "https://letterboxd.com/film/the-devils/",
+      "title": "Persona",
+      "year": 1966,
+      "slug": "persona",
+      "letterboxd": "https://letterboxd.com/film/persona/",
       "showing": true
     }
   ],
   "matches": [
-    {
-      "film": {
-        "title": "The Devils",
-        "year": 1971,
-        "letterboxd": "https://letterboxd.com/film/the-devils/",
-        "slug": "the-devils"
-      },
-      "check": false,
-      "showings": [
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-04T12:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229665205",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-04T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633176",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-04T21:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229702405",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-05T21:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229702383",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-06T20:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229688330",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-06T21:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229701910",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-06T21:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229724993",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto De Pijp",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-07T16:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229703051",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T13:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229702489",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633229",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229724954",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-09T14:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633245",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-09T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229687627",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-09T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229665212",
-          "source": "filmladder"
-        }
-      ],
-      "new": false
-    },
     {
       "film": {
         "title": "The Tree of Life",
@@ -335,6 +211,90 @@
         }
       ],
       "new": false
+    },
+    {
+      "film": {
+        "title": "Persona",
+        "year": 1966,
+        "letterboxd": "https://letterboxd.com/film/persona/",
+        "slug": "persona"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T16:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392317",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto VU",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T00:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229596680",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2026-12-10T10:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392411",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T12:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392307",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T15:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229763328",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Gigant",
+          "city": "Apeldoorn",
+          "travel_min": 30,
+          "start": "2026-12-10T18:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392057",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392312",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392203",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T21:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392199",
+          "source": "filmladder"
+        }
+      ],
+      "new": true
     }
   ],
   "recommendations": [
