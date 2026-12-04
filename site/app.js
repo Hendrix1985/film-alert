@@ -18,6 +18,12 @@
     daysOut: document.getElementById("days-out"),
     cities: document.getElementById("cities"),
     reset: document.getElementById("reset"),
+    watchlist: document.getElementById("watchlist"),
+    watchlistCount: document.getElementById("watchlist-count"),
+    listLink: document.getElementById("list-link"),
+    showRecs: document.getElementById("show-recs"),
+    recommended: document.getElementById("recommended"),
+    recommendedList: document.getElementById("recommended-list"),
   };
 
   let payload = null;
@@ -75,28 +81,32 @@
     return new Set(all.filter((c) => !off.has(c)));
   }
 
-  function filtered() {
+  // Display label -> city slug, so the city toggles can be applied to showings.
+  function slugByLabel() {
+    const map = new Map();
+    for (const c of payload.cities || []) map.set(c.label, c.city);
+    return map;
+  }
+
+  function filterEntries(entries) {
     const maxTravel = Number(settings.maxTravel ?? defaultTravel());
     const days = Number(settings.days ?? payload.days_ahead ?? 14);
     const on = activeCities();
-    const cityBySlug = new Map((payload.cities || []).map((c) => [c.city, c]));
+    const bySlug = slugByLabel();
     const now = Date.now();
     const horizon = now + days * 864e5;
 
     const films = [];
-    for (const match of payload.matches || []) {
-      const showings = (match.showings || []).filter((s) => {
+    for (const entry of entries || []) {
+      const showings = (entry.showings || []).filter((s) => {
         const t = new Date(s.start).getTime();
         if (!(t >= now - 36e5 && t <= horizon)) return false;
         if (s.travel_min != null && s.travel_min > maxTravel) return false;
-        // Map the display label back to a slug to honour the city toggles.
-        const slug = [...cityBySlug.keys()].find(
-          (k) => cityBySlug.get(k).label === s.city
-        );
+        const slug = bySlug.get(s.city);
         if (slug && !on.has(slug)) return false;
         return true;
       });
-      if (showings.length) films.push({ ...match, showings });
+      if (showings.length) films.push({ ...entry, showings });
     }
     return films;
   }
@@ -109,7 +119,12 @@
   /* ---------- rendering ---------- */
 
   function render() {
-    const films = filtered();
+    renderMatches();
+    renderRecommendations();
+  }
+
+  function renderMatches() {
+    const films = filterEntries(payload.matches);
     const showings = films.reduce((n, f) => n + f.showings.length, 0);
 
     el.summary.textContent = films.length
@@ -157,16 +172,7 @@
 
     const card = node("article", "film", [head]);
 
-    // Group showings by Amsterdam calendar day.
-    const byDay = new Map();
-    for (const s of match.showings) {
-      const d = new Date(s.start);
-      const key = dayKey(d);
-      if (!byDay.has(key)) byDay.set(key, { date: d, items: [] });
-      byDay.get(key).items.push(s);
-    }
-
-    for (const { date, items } of [...byDay.values()].sort((a, b) => a.date - b.date)) {
+    for (const { date, items } of groupByDay(match.showings)) {
       const group = node("div", "day-group", [node("div", "day-label", [dayLabel(date)])]);
       for (const s of items) group.append(showingRow(s));
       card.append(group);
@@ -194,6 +200,90 @@
       row.append(a);
     }
     return row;
+  }
+
+  /* ---------- recommendations ---------- */
+
+  function renderRecommendations() {
+    const wanted = settings.showRecs !== false;
+    const films = wanted ? filterEntries(payload.recommendations) : [];
+
+    el.recommended.hidden = films.length === 0;
+    el.recommendedList.innerHTML = "";
+    for (const film of films) el.recommendedList.append(recommendationRow(film));
+  }
+
+  // Compact and collapsed: these are suggestions, not the main event.
+  function recommendationRow(entry) {
+    const f = entry.film;
+    const summary = document.createElement("summary");
+    summary.className = "rec-summary";
+
+    if (f.rating != null) summary.append(node("span", "rating", [f.rating.toFixed(1)]));
+
+    const name = node("span", "rec-name", [f.title]);
+    if (f.year) name.append(node("span", "year", [` ${f.year}`]));
+    summary.append(name);
+
+    const n = entry.showings.length;
+    summary.append(node("span", "rec-count", [`${n} ${n === 1 ? "showing" : "showings"}`]));
+
+    const details = document.createElement("details");
+    details.className = "rec";
+    details.append(summary);
+
+    const body = node("div", "rec-body");
+    const byDay = groupByDay(entry.showings);
+    for (const { date, items } of byDay) {
+      const group = node("div", "day-group", [node("div", "day-label", [dayLabel(date)])]);
+      for (const s of items) group.append(showingRow(s));
+      body.append(group);
+    }
+
+    const lb = node("a", "rec-link", ["Look it up on Letterboxd →"]);
+    lb.href = f.letterboxd;
+    lb.target = "_blank";
+    lb.rel = "noopener";
+    body.append(lb);
+
+    details.append(body);
+    return details;
+  }
+
+  function groupByDay(showings) {
+    const byDay = new Map();
+    for (const s of showings) {
+      const d = new Date(s.start);
+      const key = dayKey(d);
+      if (!byDay.has(key)) byDay.set(key, { date: d, items: [] });
+      byDay.get(key).items.push(s);
+    }
+    return [...byDay.values()].sort((a, b) => a.date - b.date);
+  }
+
+  /* ---------- watchlist ---------- */
+
+  function renderWatchlist() {
+    const films = payload.watchlist || [];
+    el.watchlistCount.textContent = films.length ? `(${films.length})` : "";
+    el.listLink.href = payload.list_url || "https://letterboxd.com/";
+
+    el.watchlist.innerHTML = "";
+    for (const f of films) {
+      const li = document.createElement("li");
+      li.className = "watch-item";
+      li.dataset.showing = String(!!f.showing);
+
+      const link = node("a", null, [f.title]);
+      link.href = f.letterboxd;
+      link.target = "_blank";
+      link.rel = "noopener";
+
+      li.append(node("span", "tick", [f.showing ? "●" : "○"]), link);
+      if (f.year) li.append(node("span", "year", [` ${f.year}`]));
+      if (f.showing) li.append(node("span", "watch-flag", ["showing"]));
+      el.watchlist.append(li);
+    }
   }
 
   function renderStatus() {
@@ -275,6 +365,8 @@
 
     el.days.value = String(days);
     el.daysOut.textContent = `${days} ${days === 1 ? "day" : "days"}`;
+
+    el.showRecs.checked = settings.showRecs !== false;
   }
 
   function wire() {
@@ -299,6 +391,12 @@
       render();
     });
 
+    el.showRecs.addEventListener("change", () => {
+      settings.showRecs = el.showRecs.checked;
+      saveSettings();
+      renderRecommendations();
+    });
+
     el.reset.addEventListener("click", () => {
       settings = {};
       saveSettings();
@@ -319,6 +417,7 @@
       payload = json;
       syncControls();
       renderCities();
+      renderWatchlist();
       wire();
       render();
       renderStatus();

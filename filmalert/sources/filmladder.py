@@ -29,6 +29,8 @@ from ..http import Fetcher
 BASE = "https://www.filmladder.nl"
 #: "black-narcissus-1947" -> year 1947. "10s-across-the-borders" -> no year.
 TRAILING_YEAR = re.compile(r"-(\d{4})$")
+#: "7.1★" or "7,1★"
+RATING = re.compile(r"(\d+(?:[.,]\d+)?)")
 
 
 @dataclass
@@ -40,6 +42,8 @@ class Screening:
     city: str
     start: str
     tickets: str
+    #: IMDb rating as shown by Filmladder; about 15% of films have none.
+    rating: float | None = None
     source: str = "filmladder"
 
     def to_dict(self) -> dict:
@@ -54,6 +58,18 @@ def _film_slug(hall: Tag) -> str:
     """The hall div carries the film slug as its second class."""
     classes = [c for c in (hall.get("class") or []) if c != "hall"]
     return classes[0] if classes else ""
+
+
+def _rating(container: Tag) -> float | None:
+    """The IMDb rating Filmladder prints next to the title, e.g. '7.1★'."""
+    el = container.select_one(".star-rating")
+    if el is None:
+        return None
+    match = RATING.search(el.get_text(strip=True))
+    if not match:
+        return None
+    value = float(match.group(1).replace(",", "."))
+    return value if 0.0 <= value <= 10.0 else None
 
 
 def _split_year(slug: str) -> int | None:
@@ -85,6 +101,7 @@ def parse_city(html: str, city: str) -> list[Screening]:
 
             slug = _film_slug(hall)
             year = _split_year(slug)
+            rating = _rating(container)
 
             for slot in container.select("[itemprop=startDate][content]"):
                 start = (slot.get("content") or "").strip()
@@ -100,6 +117,7 @@ def parse_city(html: str, city: str) -> list[Screening]:
                         city=city,
                         start=start,
                         tickets=ticket["href"] if ticket else "",
+                        rating=rating,
                     )
                 )
 

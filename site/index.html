@@ -42,10 +42,34 @@
     <div id="cities" class="cities"></div>
   </details>
 
+  <details class="field">
+    <summary>Films on your list <span id="watchlist-count" class="count"></span></summary>
+    <ul id="watchlist" class="watchlist"></ul>
+    <p class="hint">
+      From <a id="list-link" href="#" target="_blank" rel="noopener">Classics in the cinema</a>
+      on Letterboxd. Edit the list there; this page follows it.
+    </p>
+  </details>
+
+  <div class="field">
+    <label class="switch">
+      <input type="checkbox" id="show-recs" checked>
+      <span>Show other classics nearby</span>
+    </label>
+  </div>
+
   <button id="reset" class="text-button">Reset filters</button>
 </section>
 
 <main id="results" class="results" aria-live="polite"></main>
+
+<section id="recommended" class="recommended" hidden>
+  <h2 class="section-title">
+    Also showing nearby
+    <span class="section-note">classics not on your list</span>
+  </h2>
+  <div id="recommended-list"></div>
+</section>
 
 <footer id="status" class="status"></footer>
 

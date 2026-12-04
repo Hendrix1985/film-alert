@@ -52,5 +52,11 @@
     "year": 1996,
     "slug": "the-rock",
     "letterboxd": "https://letterboxd.com/film/the-rock/"
+  },
+  {
+    "title": "The Devils",
+    "year": 1971,
+    "slug": "the-devils",
+    "letterboxd": "https://letterboxd.com/film/the-devils/"
   }
 ]

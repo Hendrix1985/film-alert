@@ -58,8 +58,12 @@ pip install -r requirements.txt
 python -m filmalert.main --no-notify     # scrape + match -> data/
 python scripts/serve_local.py            # page on http://127.0.0.1:8000/
 python tests/test_match.py               # 13 tests
+python tests/test_recommend.py           # 13 tests
 python tests/test_notify.py              # 12 tests
 ```
+
+On Windows, set `PYTHONIOENCODING=utf-8` first: the console defaults to cp1252
+and the job prints film titles such as *Le Fabuleux Destin d'Amélie Poulain*.
 
 Useful flags:
 
@@ -83,6 +87,7 @@ filmalert/http.py       shared client: plain UA, delay, bot-check detection
 filmalert/letterboxd.py list -> watchlist (plus CSV-export fallback)
 filmalert/sources/      filmladder.py parses /<city>/bioscopen
 filmalert/match.py      title normalisation + year gate
+filmalert/recommend.py  other classics nearby, ranked by rating
 filmalert/notify.py     ntfy push with scheduled delivery
 filmalert/main.py       runs everything
 data/                   written each run, committed by the job
@@ -109,6 +114,27 @@ Remakes stay apart because the year gate runs after the title comparison:
 against *Rocky* (1976) — below the threshold, and the year gate would reject it
 anyway.
 
+## Other classics nearby
+
+Under the matches the page lists classics that are playing in the region but are
+**not** on your list, so there is something to look at even in a quiet week.
+
+Filmladder prints an IMDb rating next to every film (about 85% have one), so this
+costs no extra requests and needs no API key. A film qualifies when it is at least
+`min_age_years` old, rated at least `min_rating`, and not on the list — matched or
+not, so a list film never shows up as a suggestion. Ranked by rating, best first.
+
+Tune it in `config/settings.json`:
+
+```json
+"recommendations": { "enabled": true, "min_age_years": 25, "min_rating": 7.0, "max_films": 12 }
+```
+
+These are page-only. The weekly push still covers just your own list.
+
+The **Filters** panel also lists the films being searched for, with a filled dot
+next to the ones currently showing, and links each to its Letterboxd page.
+
 ## Deploying
 
 1. Push this repo to GitHub (public, so Pages is free).
@@ -132,3 +158,6 @@ cron after 60 days of inactivity.
   `default_max_travel_min` of 60 currently excludes Den Haag and Rotterdam.
 - Only the home preset exists. Add another to `config/regions.json` before a trip.
 - "Refresh now" from the phone (build step 9, optional) is not implemented.
+- Recommendations rank by IMDb rating, not by the Letterboxd average the build
+  document suggested, because Filmladder already supplies IMDb for free. Taste-based
+  suggestions still need TMDB or your Letterboxd ratings.

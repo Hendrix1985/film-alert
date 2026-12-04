@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 from . import letterboxd, notify
 from .http import BotCheckError, Fetcher
 from .match import match_screenings
+from .recommend import recommend
 from .sources import filmladder
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -149,10 +150,29 @@ def main(argv: list[str] | None = None) -> int:
     for match in matches:
         match["new"] = match["film"]["slug"] not in previous if previous else False
 
+    rec_settings = settings.get("recommendations", {})
+    recommendations = (
+        recommend(
+            films,
+            screenings,
+            now=now,
+            travel_by_city=travel_by_city,
+            city_labels=city_labels,
+            min_age_years=rec_settings.get("min_age_years", 25),
+            min_rating=rec_settings.get("min_rating", 7.0),
+            max_films=rec_settings.get("max_films", 12),
+        )
+        if rec_settings.get("enabled", True)
+        else []
+    )
+
+    showing_slugs = {m["film"]["slug"] for m in matches}
+
     payload = {
         "generated_at": now.isoformat(),
         "preset": preset_name,
         "preset_label": preset["label"],
+        "list_url": settings["letterboxd_list_url"],
         "days_ahead": settings["days_ahead"],
         "cities": [
             {"city": c["city"], "label": c["label"], "travel_min": c["travel_min"]}
@@ -162,7 +182,12 @@ def main(argv: list[str] | None = None) -> int:
         "problems": problems,
         "watchlist_count": len(films),
         "screenings_count": len(screenings),
+        # The page lists these under the filters so it is clear what was searched for.
+        "watchlist": [
+            {**f.to_dict(), "showing": f.slug in showing_slugs} for f in films
+        ],
         "matches": matches,
+        "recommendations": recommendations,
     }
 
     print(
@@ -178,6 +203,16 @@ def main(argv: list[str] | None = None) -> int:
             f"{len(match['showings'])} showings{flag}",
             file=sys.stderr,
         )
+
+    if recommendations:
+        print(f"\n{len(recommendations)} other classics nearby:", file=sys.stderr)
+        for rec in recommendations:
+            film = rec["film"]
+            print(
+                f"  {film['rating']:>4}  {film['title']} ({film['year']}) - "
+                f"{len(rec['showings'])} showings",
+                file=sys.stderr,
+            )
 
     if args.dry_run:
         print("\n--dry-run: nothing written", file=sys.stderr)

@@ -6,6 +6,12 @@
   "notify_when_empty": false,
   "fuzzy_threshold": 90,
   "year_tolerance": 1,
+  "recommendations": {
+    "enabled": true,
+    "min_age_years": 25,
+    "min_rating": 7.0,
+    "max_films": 12
+  },
   "request_delay_seconds": 3,
   "user_agent": "film-alert/0.1 (personal cinema listing matcher; +https://github.com/)",
   "page_url": ""

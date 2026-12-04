@@ -88,6 +88,33 @@ class Showing:
         }
 
 
+def to_showing(
+    screening: Screening,
+    travel_by_city: dict[str, int],
+    city_labels: dict[str, str],
+) -> Showing:
+    return Showing(
+        cinema=screening.cinema,
+        city=city_labels.get(screening.city, screening.city.title()),
+        travel_min=travel_by_city.get(screening.city),
+        start=screening.start,
+        tickets=screening.tickets,
+        source=screening.source,
+    )
+
+
+def dedupe_sorted(showings: list[Showing]) -> list[Showing]:
+    """Chronological, with one entry per cinema and start time."""
+    unique: list[Showing] = []
+    seen: set[tuple[str, str]] = set()
+    for showing in sorted(showings, key=lambda s: s.start):
+        key = (showing.cinema, showing.start)
+        if key not in seen:
+            seen.add(key)
+            unique.append(showing)
+    return unique
+
+
 def match_screenings(
     films: list[Film],
     screenings: list[Screening],
@@ -160,30 +187,13 @@ def match_screenings(
 
         bucket = buckets[film.slug]
         bucket["check"] = bucket["check"] or uncertain
-        bucket["showings"].append(
-            Showing(
-                cinema=screening.cinema,
-                city=city_labels.get(screening.city, screening.city.title()),
-                travel_min=travel_by_city.get(screening.city),
-                start=screening.start,
-                tickets=screening.tickets,
-                source=screening.source,
-            )
-        )
+        bucket["showings"].append(to_showing(screening, travel_by_city, city_labels))
 
     results = []
     for bucket in buckets.values():
         if not bucket["showings"]:
             continue
-        showings = sorted(bucket["showings"], key=lambda s: s.start)
-        # Drop duplicate slots (same cinema and start time).
-        unique: list[Showing] = []
-        seen: set[tuple[str, str]] = set()
-        for showing in showings:
-            key = (showing.cinema, showing.start)
-            if key not in seen:
-                seen.add(key)
-                unique.append(showing)
+        unique = dedupe_sorted(bucket["showings"])
 
         film: Film = bucket["film"]
         results.append(
