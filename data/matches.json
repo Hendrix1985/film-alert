@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:24:15.706712+01:00",
+  "generated_at": "2026-12-05T15:30:09.051322+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,15 +112,15 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 5762,
+      "screenings": 5744,
       "scraped_at": "2026-12-04T13:18:11.257479+01:00",
       "reused": true,
       "ok": true
     }
   },
   "problems": [],
-  "watchlist_count": 33,
-  "screenings_count": 5762,
+  "watchlist_count": 34,
+  "screenings_count": 5744,
   "screenings_scraped_at": "2026-12-04T13:18:11.257479+01:00",
   "mode": "list-only",
   "watchlist": [
@@ -353,6 +353,13 @@
       "year": 2005,
       "slug": "the-new-world",
       "letterboxd": "https://letterboxd.com/film/the-new-world/",
+      "showing": false
+    },
+    {
+      "title": "Metropolis",
+      "year": 1927,
+      "slug": "metropolis",
+      "letterboxd": "https://letterboxd.com/film/metropolis/",
       "showing": false
     }
   ],

@@ -196,5 +196,11 @@
     "year": 2005,
     "slug": "the-new-world",
     "letterboxd": "https://letterboxd.com/film/the-new-world/"
+  },
+  {
+    "title": "Metropolis",
+    "year": 1927,
+    "slug": "metropolis",
+    "letterboxd": "https://letterboxd.com/film/metropolis/"
   }
 ]
