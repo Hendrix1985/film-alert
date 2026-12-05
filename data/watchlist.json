@@ -202,5 +202,11 @@
     "year": 1927,
     "slug": "metropolis",
     "letterboxd": "https://letterboxd.com/film/metropolis/"
+  },
+  {
+    "title": "Back to the Future",
+    "year": 1985,
+    "slug": "back-to-the-future",
+    "letterboxd": "https://letterboxd.com/film/back-to-the-future/"
   }
 ]

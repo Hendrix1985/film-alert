@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:34:31.590821+01:00",
+  "generated_at": "2026-12-05T15:43:43.462392+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,17 +112,17 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 5830,
+      "screenings": 5819,
       "scraped_at": "2026-12-05T15:34:31.590821+01:00",
-      "reused": false,
+      "reused": true,
       "ok": true
     }
   },
   "problems": [],
-  "watchlist_count": 34,
-  "screenings_count": 5830,
+  "watchlist_count": 35,
+  "screenings_count": 5819,
   "screenings_scraped_at": "2026-12-05T15:34:31.590821+01:00",
-  "mode": "full",
+  "mode": "list-only",
   "watchlist": [
     {
       "title": "The Tree of Life",
@@ -361,6 +361,13 @@
       "slug": "metropolis",
       "letterboxd": "https://letterboxd.com/film/metropolis/",
       "showing": false
+    },
+    {
+      "title": "Back to the Future",
+      "year": 1985,
+      "slug": "back-to-the-future",
+      "letterboxd": "https://letterboxd.com/film/back-to-the-future/",
+      "showing": true
     }
   ],
   "matches": [
@@ -383,6 +390,26 @@
         }
       ],
       "new": false
+    },
+    {
+      "film": {
+        "title": "Back to the Future",
+        "year": 1985,
+        "letterboxd": "https://letterboxd.com/film/back-to-the-future/",
+        "slug": "back-to-the-future"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-07T13:55:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633209",
+          "source": "filmladder"
+        }
+      ],
+      "new": true
     },
     {
       "film": {
@@ -797,25 +824,6 @@
           "travel_min": 45,
           "start": "2026-12-11T19:30:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229790258",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Back to the Future",
-        "year": 1985,
-        "rating": 8.5,
-        "letterboxd": "https://letterboxd.com/search/films/Back%20to%20the%20Future%201985/",
-        "slug": "back-to-the-future"
-      },
-      "showings": [
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-07T13:55:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633209",
           "source": "filmladder"
         }
       ]
@@ -1686,6 +1694,25 @@
           "travel_min": 35,
           "start": "2026-12-08T10:05:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229633231",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "The Exorcist",
+        "year": 1973,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/The%20Exorcist%201973/",
+        "slug": "exorcist"
+      },
+      "showings": [
+        {
+          "cinema": "Cinema De Vlugt",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-08T20:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724968",
           "source": "filmladder"
         }
       ]
