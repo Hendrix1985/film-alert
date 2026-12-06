@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:35:18.162599+01:00",
+  "generated_at": "2026-12-06T15:40:47.959063+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,15 +112,15 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 4648,
+      "screenings": 4432,
       "scraped_at": "2026-12-05T15:34:31.590821+01:00",
       "reused": true,
       "ok": true
     }
   },
   "problems": [],
-  "watchlist_count": 33,
-  "screenings_count": 4648,
+  "watchlist_count": 34,
+  "screenings_count": 4432,
   "screenings_scraped_at": "2026-12-05T15:34:31.590821+01:00",
   "mode": "list-only",
   "watchlist": [
@@ -354,9 +354,44 @@
       "slug": "metropolis",
       "letterboxd": "https://letterboxd.com/film/metropolis/",
       "showing": false
+    },
+    {
+      "title": "Synecdoche, New York",
+      "year": 2008,
+      "slug": "synecdoche-new-york",
+      "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/",
+      "showing": true
     }
   ],
   "matches": [
+    {
+      "film": {
+        "title": "Synecdoche, New York",
+        "year": 2008,
+        "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/",
+        "slug": "synecdoche-new-york"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-07T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633220",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-09T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229633246",
+          "source": "filmladder"
+        }
+      ],
+      "new": true
+    },
     {
       "film": {
         "title": "Persona",
@@ -508,54 +543,6 @@
         "slug": "lord-of-the-rings-the-fellowship-of-the-ring"
       },
       "showings": [
-        {
-          "cinema": "Pathé Amersfoort",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-06T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229676703",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Pathé Rembrandt Utrecht",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-06T14:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229675984",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-06T14:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229391863",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-06T14:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229391866",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Kok CinemaXX",
-          "city": "Harderwijk",
-          "travel_min": 20,
-          "start": "2026-12-06T15:00:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "CineLounge",
-          "city": "Houten",
-          "travel_min": 25,
-          "start": "2026-12-06T15:00:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
         {
           "cinema": "Pathé City",
           "city": "Amsterdam",
@@ -816,22 +803,6 @@
         "slug": "fabuleux-destin-d-amelie-poulain"
       },
       "showings": [
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-06T14:50:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229284810",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-06T15:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229633197",
-          "source": "filmladder"
-        },
         {
           "cinema": "Pathé City",
           "city": "Amsterdam",

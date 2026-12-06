@@ -196,5 +196,11 @@
     "year": 1927,
     "slug": "metropolis",
     "letterboxd": "https://letterboxd.com/film/metropolis/"
+  },
+  {
+    "title": "Synecdoche, New York",
+    "year": 2008,
+    "slug": "synecdoche-new-york",
+    "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/"
   }
 ]
