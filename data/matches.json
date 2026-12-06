@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:29:40.318770+01:00",
+  "generated_at": "2026-12-06T13:35:18.162599+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,7 +112,7 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 4667,
+      "screenings": 4648,
       "scraped_at": "2026-12-05T15:34:31.590821+01:00",
       "reused": true,
       "ok": true
@@ -120,7 +120,7 @@
   },
   "problems": [],
   "watchlist_count": 33,
-  "screenings_count": 4667,
+  "screenings_count": 4648,
   "screenings_scraped_at": "2026-12-05T15:34:31.590821+01:00",
   "mode": "list-only",
   "watchlist": [
@@ -816,14 +816,6 @@
         "slug": "fabuleux-destin-d-amelie-poulain"
       },
       "showings": [
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-06T13:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229701323",
-          "source": "filmladder"
-        },
         {
           "cinema": "De Uitkijk",
           "city": "Amsterdam",
