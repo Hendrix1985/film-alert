@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:57:42.258854+01:00",
+  "generated_at": "2026-12-08T18:00:16.450702+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,16 +112,16 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 8341,
-      "scraped_at": "2026-12-08T13:57:42.258854+01:00",
+      "screenings": 7944,
+      "scraped_at": "2026-12-08T18:00:16.450702+01:00",
       "reused": false,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 34,
-  "screenings_count": 8341,
-  "screenings_scraped_at": "2026-12-08T13:57:42.258854+01:00",
+  "screenings_count": 7944,
+  "screenings_scraped_at": "2026-12-08T18:00:16.450702+01:00",
   "mode": "full",
   "watchlist": [
     {
@@ -956,7 +956,7 @@
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-10T13:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841680",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229852361",
           "source": "filmladder"
         },
         {
@@ -964,7 +964,7 @@
           "city": "Amersfoort",
           "travel_min": 0,
           "start": "2026-12-10T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841173",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229850641",
           "source": "filmladder"
         },
         {
@@ -972,7 +972,7 @@
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-10T14:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841681",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229852362",
           "source": "filmladder"
         },
         {
@@ -980,7 +980,7 @@
           "city": "Arnhem",
           "travel_min": 58,
           "start": "2026-12-10T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229844848",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229857048",
           "source": "filmladder"
         },
         {
@@ -988,7 +988,7 @@
           "city": "Hilversum",
           "travel_min": 20,
           "start": "2026-12-10T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229846229",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229858436",
           "source": "filmladder"
         },
         {
@@ -996,7 +996,7 @@
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-10T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841682",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229852364",
           "source": "filmladder"
         },
         {
@@ -1012,7 +1012,7 @@
           "city": "Apeldoorn",
           "travel_min": 30,
           "start": "2026-12-10T19:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229844601",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229856794",
           "source": "filmladder"
         },
         {
@@ -1020,7 +1020,7 @@
           "city": "Deventer",
           "travel_min": 45,
           "start": "2026-12-11T19:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229842657",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229854850",
           "source": "filmladder"
         },
         {
@@ -1052,7 +1052,7 @@
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-14T14:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841683",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229852366",
           "source": "filmladder"
         }
       ]
@@ -1124,30 +1124,6 @@
       },
       "showings": [
         {
-          "cinema": "Springhaver",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-08T16:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229701772",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T16:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229701239",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Pathé Tuschinski",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T18:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229674029",
-          "source": "filmladder"
-        },
-        {
           "cinema": "The Movies",
           "city": "Amsterdam",
           "travel_min": 35,
@@ -1208,7 +1184,7 @@
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-08T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841809",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229852498",
           "source": "filmladder"
         },
         {
@@ -1280,7 +1256,7 @@
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-09T17:20:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229841810",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229852499",
           "source": "filmladder"
         },
         {
@@ -1748,11 +1724,19 @@
           "source": "filmladder"
         },
         {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-13T18:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229848465",
+          "source": "filmladder"
+        },
+        {
           "cinema": "Filmhuis Bussum",
           "city": "Bussum",
           "travel_min": 18,
           "start": "2026-12-13T20:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229840393",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229849670",
           "source": "filmladder"
         },
         {
@@ -1824,7 +1808,7 @@
           "city": "Bussum",
           "travel_min": 18,
           "start": "2026-12-14T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229840394",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229849671",
           "source": "filmladder"
         },
         {
@@ -1849,33 +1833,6 @@
           "travel_min": 35,
           "start": "2026-12-14T21:05:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229284811",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "La Haine",
-        "year": 1995,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
-        "slug": "haine"
-      },
-      "showings": [
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-08T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229665210",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-10T16:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803808",
           "source": "filmladder"
         }
       ]
@@ -1933,6 +1890,25 @@
           "travel_min": 15,
           "start": "2026-12-09T18:15:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229701713",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "La Haine",
+        "year": 1995,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
+        "slug": "haine"
+      },
+      "showings": [
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-10T16:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803808",
           "source": "filmladder"
         }
       ]
