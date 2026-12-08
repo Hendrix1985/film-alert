@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:56:42.129742+01:00",
+  "generated_at": "2026-12-08T13:57:42.258854+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -113,16 +113,16 @@
       "cities_requested": 20,
       "cities_ok": 20,
       "screenings": 8341,
-      "scraped_at": "2026-12-08T08:08:25.032261+01:00",
-      "reused": true,
+      "scraped_at": "2026-12-08T13:57:42.258854+01:00",
+      "reused": false,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 34,
   "screenings_count": 8341,
-  "screenings_scraped_at": "2026-12-08T08:08:25.032261+01:00",
-  "mode": "list-only",
+  "screenings_scraped_at": "2026-12-08T13:57:42.258854+01:00",
+  "mode": "full",
   "watchlist": [
     {
       "title": "The Third Man",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:08:25.032261+01:00",
+  "generated_at": "2026-12-08T13:57:42.258854+01:00",
   "days_ahead": 14,
   "cities": [
     "amersfoort",
@@ -23,7 +23,7 @@
     "haarlem",
     "leiden"
   ],
-  "count": 8693,
+  "count": 8341,
   "screenings": [
     {
       "title": "A Little Gray Wolf Will Come",
@@ -56,17 +56,6 @@
       "start": "2026-12-08T14:25:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688599",
       "rating": 7.9,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "De Lieve Vrouw",
-      "city": "amersfoort",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688609",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -196,17 +185,6 @@
       "source_slug": "fatherland-2026",
       "cinema": "De Lieve Vrouw",
       "city": "amersfoort",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688617",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "De Lieve Vrouw",
-      "city": "amersfoort",
       "start": "2026-12-08T18:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688619",
       "rating": 7.3,
@@ -295,31 +273,9 @@
       "source_slug": "fausse-note-2026",
       "cinema": "De Lieve Vrouw",
       "city": "amersfoort",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688612",
-      "rating": 6.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fausse Note",
-      "year": 2026,
-      "source_slug": "fausse-note-2026",
-      "cinema": "De Lieve Vrouw",
-      "city": "amersfoort",
       "start": "2026-12-11T11:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229644027",
       "rating": 6.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "De Lieve Vrouw",
-      "city": "amersfoort",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688627",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -669,17 +625,6 @@
       "source_slug": "the-cycle-of-love-2025",
       "cinema": "De Lieve Vrouw",
       "city": "amersfoort",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688658",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "De Lieve Vrouw",
-      "city": "amersfoort",
       "start": "2026-12-09T13:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688659",
       "rating": 7.8,
@@ -848,17 +793,6 @@
       "start": "2026-12-13T17:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813759",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "source_slug": "the-only-living-pickpocket-in-new-york-2026",
-      "cinema": "De Lieve Vrouw",
-      "city": "amersfoort",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688665",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -1428,17 +1362,6 @@
       "source_slug": "disney-s-hexed-nl-2026",
       "cinema": "Pathé Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709077",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-09T13:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709078",
       "rating": 6.6,
@@ -1562,17 +1485,6 @@
       "city": "amersfoort",
       "start": "2026-12-14T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833681",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709116",
       "rating": 6.6,
       "source": "filmladder"
     },
@@ -1747,41 +1659,8 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709122",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-09T10:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709123",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709044",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T13:35:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709045",
       "rating": null,
       "source": "filmladder"
     },
@@ -2000,17 +1879,6 @@
       "source_slug": "meet-the-parents-focker-in-law-2026",
       "cinema": "Pathé Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708973",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-08T21:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708974",
       "rating": 6.4,
@@ -2149,17 +2017,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228652197",
-      "rating": 7.7,
-      "source": "filmladder"
-    },
-    {
       "title": "Skeer",
       "year": 2026,
       "source_slug": "skeer-2026",
@@ -2244,17 +2101,6 @@
       "city": "amersfoort",
       "start": "2026-12-14T22:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833657",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)2D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708961",
       "rating": null,
       "source": "filmladder"
     },
@@ -2355,28 +2201,6 @@
       "start": "2026-12-13T12:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833559",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709003",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709004",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -2924,17 +2748,6 @@
       "source_slug": "wen-er-maar-aan-2026",
       "cinema": "Pathé Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709093",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wen Er Maar Aan",
-      "year": 2026,
-      "source_slug": "wen-er-maar-aan-2026",
-      "cinema": "Pathé Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-09T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709094",
       "rating": 6.5,
@@ -3364,17 +3177,6 @@
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
       "cinema": "Vue Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T10:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841099",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-09T10:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841100",
       "rating": null,
@@ -3488,28 +3290,6 @@
       "start": "2026-12-14T13:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841110",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841225",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841226",
-      "rating": 6.6,
       "source": "filmladder"
     },
     {
@@ -3716,17 +3496,6 @@
       "source_slug": "ebenezer-2026",
       "cinema": "Vue Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841055",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-08T20:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841056",
       "rating": 7.2,
@@ -3914,17 +3683,6 @@
       "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
       "cinema": "Vue Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841083",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-09T13:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841084",
       "rating": null,
@@ -4038,17 +3796,6 @@
       "start": "2026-12-14T14:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841094",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T10:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841180",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -4409,17 +4156,6 @@
       "source_slug": "paper-tiger-2026",
       "cinema": "Vue Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841242",
-      "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": 2026,
-      "source_slug": "paper-tiger-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-10T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841243",
       "rating": 7.0,
@@ -4706,17 +4442,6 @@
       "source_slug": "the-cat-in-the-hat-ov-2026",
       "cinema": "Vue Amersfoort",
       "city": "amersfoort",
-      "start": "2026-12-08T12:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841080",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (OV)",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-ov-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
       "start": "2026-12-08T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841081",
       "rating": null,
@@ -4742,17 +4467,6 @@
       "start": "2026-12-08T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841054",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229840907",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -5402,17 +5116,6 @@
       "start": "2026-12-14T21:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841169",
       "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wen Er Maar Aan",
-      "year": 2026,
-      "source_slug": "wen-er-maar-aan-2026",
-      "cinema": "Vue Amersfoort",
-      "city": "amersfoort",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229840893",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -6169,17 +5872,6 @@
       "source_slug": "carnaval-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701380",
-      "rating": 6.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Carnaval",
-      "year": 2026,
-      "source_slug": "carnaval-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-08T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229701378",
       "rating": 6.2,
@@ -6400,17 +6092,6 @@
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704712",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-09T10:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229704721",
       "rating": null,
@@ -6458,28 +6139,6 @@
       "start": "2026-12-14T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229828849",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700604",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700605",
-      "rating": 6.6,
       "source": "filmladder"
     },
     {
@@ -6906,28 +6565,6 @@
       "source_slug": "ebenezer-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700890",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700891",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-08T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229700892",
       "rating": 7.2,
@@ -7181,17 +6818,6 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703559",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-09T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703563",
       "rating": null,
@@ -7315,28 +6941,6 @@
       "city": "utrecht",
       "start": "2026-12-11T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1228668701",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702863",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702865",
       "rating": null,
       "source": "filmladder"
     },
@@ -7591,28 +7195,6 @@
       "start": "2026-12-14T17:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229826308",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702244",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702240",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -8221,50 +7803,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Shaun het Schaap: Het Beest van de Boerderij",
-      "year": 2026,
-      "source_slug": "shaun-het-schaap-het-beest-van-de-boerderij-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705762",
-      "rating": 7.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Shaun het Schaap: Het Beest van de Boerderij",
-      "year": 2026,
-      "source_slug": "shaun-het-schaap-het-beest-van-de-boerderij-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705764",
-      "rating": 7.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)2D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701821",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)2D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701822",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
       "title": "The Cat in the Hat (NL)2D",
       "year": 2026,
       "source_slug": "the-cat-in-the-hat-nl-2026",
@@ -8391,17 +7929,6 @@
       "source_slug": "the-cat-in-the-hat-ov-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701826",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (OV)",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-ov-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-08T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229701824",
       "rating": null,
@@ -8493,28 +8020,6 @@
       "start": "2026-12-14T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229826834",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700132",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700136",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -9117,17 +8622,6 @@
       "source_slug": "the-odyssey-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705082",
-      "rating": 8.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Odyssey2D",
-      "year": 2026,
-      "source_slug": "the-odyssey-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-08T20:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705084",
       "rating": 8.3,
@@ -9296,17 +8790,6 @@
       "start": "2026-12-14T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830348",
       "rating": 6.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702700",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -9667,17 +9150,6 @@
       "source_slug": "wicker-2026",
       "cinema": "Kinepolis Jaarbeurs Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705363",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wicker",
-      "year": 2026,
-      "source_slug": "wicker-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
       "start": "2026-12-08T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705361",
       "rating": 7.2,
@@ -9725,17 +9197,6 @@
       "start": "2026-12-14T12:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830392",
       "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704420",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -9879,17 +9340,6 @@
       "start": "2026-12-14T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830329",
       "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wildwood",
-      "year": 2026,
-      "source_slug": "wildwood-2026",
-      "cinema": "Kinepolis Jaarbeurs Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704033",
-      "rating": 8.6,
       "source": "filmladder"
     },
     {
@@ -10110,17 +9560,6 @@
       "start": "2026-12-14T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229829742",
       "rating": 8.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "A Little Gray Wolf Will Come",
-      "year": 2026,
-      "source_slug": "a-little-gray-wolf-will-come-2026",
-      "cinema": "Louis Hartlooper Complex",
-      "city": "utrecht",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701790",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -10492,17 +9931,6 @@
       "source_slug": "digger-2026",
       "cinema": "Louis Hartlooper Complex",
       "city": "utrecht",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701795",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Digger",
-      "year": 2026,
-      "source_slug": "digger-2026",
-      "cinema": "Louis Hartlooper Complex",
-      "city": "utrecht",
       "start": "2026-12-10T17:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813469",
       "rating": 7.5,
@@ -10538,17 +9966,6 @@
       "city": "utrecht",
       "start": "2026-12-13T17:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813493",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Louis Hartlooper Complex",
-      "city": "utrecht",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701786",
       "rating": 7.5,
       "source": "filmladder"
     },
@@ -10748,17 +10165,6 @@
       "start": "2026-12-14T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1227578042",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Nagi Notes",
-      "year": 2026,
-      "source_slug": "nagi-notes-2026",
-      "cinema": "Louis Hartlooper Complex",
-      "city": "utrecht",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701792",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -11155,17 +10561,6 @@
       "start": "2026-12-14T12:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813459",
       "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "Louis Hartlooper Complex",
-      "city": "utrecht",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701801",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -11845,17 +11240,6 @@
       "source_slug": "behemoth-2026",
       "cinema": "Pathé Rembrandt Utrecht",
       "city": "utrecht",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708080",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "Pathé Rembrandt Utrecht",
-      "city": "utrecht",
       "start": "2026-12-08T19:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708081",
       "rating": 7.2,
@@ -12024,17 +11408,6 @@
       "start": "2026-12-14T17:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229832906",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Rembrandt Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708044",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -12244,17 +11617,6 @@
       "start": "2026-12-12T17:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229832874",
       "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé Rembrandt Utrecht",
-      "city": "utrecht",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228652140",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -12956,17 +12318,6 @@
       "source_slug": "disney-s-hexed-nl-2026",
       "cinema": "Pathé Utrecht Leidsche Rijn",
       "city": "utrecht",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710339",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
       "start": "2026-12-08T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710340",
       "rating": 6.6,
@@ -13190,17 +12541,6 @@
       "start": "2026-12-12T17:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834838",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
-      "start": "2026-12-08T11:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710280",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -13451,17 +12791,6 @@
       "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
       "cinema": "Pathé Utrecht Leidsche Rijn",
       "city": "utrecht",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710309",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
       "start": "2026-12-09T11:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710310",
       "rating": null,
@@ -13564,28 +12893,6 @@
       "start": "2026-12-08T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710321",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710217",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710218",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -13990,17 +13297,6 @@
       "source_slug": "the-cat-in-the-hat-ov-2026",
       "cinema": "Pathé Utrecht Leidsche Rijn",
       "city": "utrecht",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710351",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (OV)",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-ov-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
       "start": "2026-12-08T19:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710352",
       "rating": null,
@@ -14070,17 +13366,6 @@
       "start": "2026-12-13T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834699",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710257",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -14300,17 +13585,6 @@
       "city": "utrecht",
       "start": "2026-12-14T18:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834750",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the ReapingIMAX",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710256",
       "rating": 7.4,
       "source": "filmladder"
     },
@@ -14587,17 +13861,6 @@
       "start": "2026-12-13T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834813",
       "rating": 6.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Utrecht Leidsche Rijn",
-      "city": "utrecht",
-      "start": "2026-12-08T12:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710298",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -15178,17 +14441,6 @@
       "source_slug": "minotaur-2026",
       "cinema": "Slachtstraat",
       "city": "utrecht",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701788",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Slachtstraat",
-      "city": "utrecht",
       "start": "2026-12-08T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229701750",
       "rating": 7.6,
@@ -15481,17 +14733,6 @@
       "source": "filmladder"
     },
     {
-      "title": "The Return",
-      "year": 2003,
-      "source_slug": "the-return-2003",
-      "cinema": "Slachtstraat",
-      "city": "utrecht",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701797",
-      "rating": 7.9,
-      "source": "filmladder"
-    },
-    {
       "title": "The Year of the Ghost",
       "year": 2026,
       "source_slug": "the-year-of-the-ghost-2026",
@@ -15566,17 +14807,6 @@
       "start": "2026-12-14T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813271",
       "rating": 6.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Whispers in May",
-      "year": 2026,
-      "source_slug": "whispers-in-may-2026",
-      "cinema": "Slachtstraat",
-      "city": "utrecht",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701799",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -15863,17 +15093,6 @@
       "start": "2026-12-14T16:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813433",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Springhaver",
-      "city": "utrecht",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701803",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -16355,17 +15574,6 @@
       "source_slug": "queen-at-sea-2026",
       "cinema": "Springhaver",
       "city": "utrecht",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701784",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "Springhaver",
-      "city": "utrecht",
       "start": "2026-12-09T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229701710",
       "rating": 7.5,
@@ -16468,17 +15676,6 @@
       "start": "2026-12-14T20:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813276",
       "rating": 7.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "Spinoza",
-      "year": 2026,
-      "source_slug": "spinoza-2026",
-      "cinema": "Springhaver",
-      "city": "utrecht",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229701805",
-      "rating": 6.7,
       "source": "filmladder"
     },
     {
@@ -16938,17 +16135,6 @@
       "source_slug": "minotaur-2026",
       "cinema": "Filmhuis Bussum",
       "city": "bussum",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229840444",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Filmhuis Bussum",
-      "city": "bussum",
       "start": "2026-12-10T13:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229840445",
       "rating": 7.6,
@@ -17260,17 +16446,6 @@
       "start": "2026-12-14T20:55:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229840508",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Whispers in May",
-      "year": 2026,
-      "source_slug": "whispers-in-may-2026",
-      "cinema": "Filmhuis Bussum",
-      "city": "bussum",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229840509",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -17876,17 +17051,6 @@
       "start": "2026-12-12T11:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812274",
       "rating": 6.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Filmtheater Hilversum",
-      "city": "hilversum",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687578",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -19105,17 +18269,6 @@
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
       "cinema": "Vue Hilversum",
       "city": "hilversum",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229846170",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Vue Hilversum",
-      "city": "hilversum",
       "start": "2026-12-08T16:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229846171",
       "rating": null,
@@ -19305,17 +18458,6 @@
       "city": "hilversum",
       "start": "2026-12-14T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229846275",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Vue Hilversum",
-      "city": "hilversum",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229846146",
       "rating": 6.6,
       "source": "filmladder"
     },
@@ -19669,17 +18811,6 @@
       "start": "2026-12-14T17:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229846236",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Vue Hilversum",
-      "city": "hilversum",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229846187",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -20194,17 +19325,6 @@
       "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
       "cinema": "Vue Hilversum",
       "city": "hilversum",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229845994",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Hilversum",
-      "city": "hilversum",
       "start": "2026-12-08T15:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229845995",
       "rating": 7.4,
@@ -20560,17 +19680,6 @@
       "start": "2026-12-13T16:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229846292",
       "rating": 8.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Vue Hilversum",
-      "city": "hilversum",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229846212",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -22840,17 +21949,6 @@
       "source": "filmladder"
     },
     {
-      "title": "All of a Sudden",
-      "year": 2026,
-      "source_slug": "all-of-a-sudden-2026",
-      "cinema": "Gigant",
-      "city": "apeldoorn",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688041",
-      "rating": 7.9,
-      "source": "filmladder"
-    },
-    {
       "title": "Behemoth!",
       "year": 2026,
       "source_slug": "behemoth-2026",
@@ -22925,17 +22023,6 @@
       "start": "2026-12-14T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812317",
       "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Cold War",
-      "year": 2018,
-      "source_slug": "cold-war-2018",
-      "cinema": "Gigant",
-      "city": "apeldoorn",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228833292",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -23024,17 +22111,6 @@
       "start": "2026-12-14T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812324",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Gigant",
-      "city": "apeldoorn",
-      "start": "2026-12-08T12:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688055",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -23373,17 +22449,6 @@
       "source_slug": "queen-at-sea-2026",
       "cinema": "Gigant",
       "city": "apeldoorn",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688087",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "Gigant",
-      "city": "apeldoorn",
       "start": "2026-12-09T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688092",
       "rating": 7.5,
@@ -23420,17 +22485,6 @@
       "start": "2026-12-08T17:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688079",
       "rating": 6.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "Gigant",
-      "city": "apeldoorn",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688088",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -23629,17 +22683,6 @@
       "start": "2026-12-09T18:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688098",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Time and Water",
-      "year": 2026,
-      "source_slug": "time-and-water-2026",
-      "cinema": "Gigant",
-      "city": "apeldoorn",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688104",
-      "rating": 6.9,
       "source": "filmladder"
     },
     {
@@ -23925,17 +22968,6 @@
       "city": "apeldoorn",
       "start": "2026-12-13T15:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229844628",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Vue Apeldoorn",
-      "city": "apeldoorn",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229844542",
       "rating": null,
       "source": "filmladder"
     },
@@ -24341,17 +23373,6 @@
       "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
       "cinema": "Vue Apeldoorn",
       "city": "apeldoorn",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229844530",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Vue Apeldoorn",
-      "city": "apeldoorn",
       "start": "2026-12-09T14:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229844531",
       "rating": null,
@@ -24440,17 +23461,6 @@
       "source_slug": "laatbloeier-2026",
       "cinema": "Vue Apeldoorn",
       "city": "apeldoorn",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229844610",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Vue Apeldoorn",
-      "city": "apeldoorn",
       "start": "2026-12-08T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229844611",
       "rating": 6.8,
@@ -24531,17 +23541,6 @@
       "start": "2026-12-14T18:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229844618",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Vue Apeldoorn",
-      "city": "apeldoorn",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229844559",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -24993,17 +23992,6 @@
       "start": "2026-12-08T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229844502",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Apeldoorn",
-      "city": "apeldoorn",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229844399",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -25518,17 +24506,6 @@
       "source_slug": "behemoth-2026",
       "cinema": "Cinecenter",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687479",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "Cinecenter",
-      "city": "amsterdam",
       "start": "2026-12-08T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229687481",
       "rating": 7.2,
@@ -25815,17 +24792,6 @@
       "source_slug": "fatherland-2026",
       "cinema": "Cinecenter",
       "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229665302",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Cinecenter",
-      "city": "amsterdam",
       "start": "2026-12-08T14:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229665307",
       "rating": 7.3,
@@ -26016,17 +24982,6 @@
       "start": "2026-12-14T19:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813091",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Cinecenter",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229665301",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -26244,17 +25199,6 @@
       "source_slug": "minotaur-2026",
       "cinema": "Cinecenter",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229665304",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Cinecenter",
-      "city": "amsterdam",
       "start": "2026-12-08T15:25:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229665308",
       "rating": 7.6,
@@ -26401,17 +25345,6 @@
       "start": "2026-12-14T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813095",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": 2026,
-      "source_slug": "paper-tiger-2026",
-      "cinema": "Cinecenter",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687480",
-      "rating": 7.0,
       "source": "filmladder"
     },
     {
@@ -26863,17 +25796,6 @@
       "start": "2026-12-14T18:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813089",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Cinecenter",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229665305",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -27894,17 +26816,6 @@
       "source_slug": "donnie-darko-2001",
       "cinema": "Cinema The Pulse",
       "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229724966",
-      "rating": 8.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Donnie Darko",
-      "year": 2001,
-      "source_slug": "donnie-darko-2001",
-      "cinema": "Cinema The Pulse",
-      "city": "amsterdam",
       "start": "2026-12-14T16:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830179",
       "rating": 8.0,
@@ -27952,17 +26863,6 @@
       "start": "2026-12-13T18:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229295200",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Cinema The Pulse",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229724948",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -28642,17 +27542,6 @@
       "source_slug": "paper-tiger-2026",
       "cinema": "Cinema The Pulse",
       "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229724965",
-      "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": 2026,
-      "source_slug": "paper-tiger-2026",
-      "cinema": "Cinema The Pulse",
-      "city": "amsterdam",
       "start": "2026-12-08T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229724944",
       "rating": 7.0,
@@ -28788,17 +27677,6 @@
       "start": "2026-12-14T16:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830194",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "Cinema The Pulse",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229724964",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -28997,17 +27875,6 @@
       "start": "2026-12-13T17:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229654882",
       "rating": 7.9,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "source_slug": "the-only-living-pickpocket-in-new-york-2026",
-      "cinema": "Cinema The Pulse",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229724949",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -29294,17 +28161,6 @@
       "start": "2026-12-09T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229724924",
       "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Cinema The Pulse",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229724947",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -29885,17 +28741,6 @@
       "source_slug": "stand-up-2026",
       "cinema": "De Balie",
       "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705167",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Stand Up",
-      "year": 2026,
-      "source_slug": "stand-up-2026",
-      "cinema": "De Balie",
-      "city": "amsterdam",
       "start": "2026-12-09T15:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705185",
       "rating": 7.6,
@@ -29932,17 +28777,6 @@
       "start": "2026-12-14T15:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229829182",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Year of the Ghost",
-      "year": 2026,
-      "source_slug": "the-year-of-the-ghost-2026",
-      "cinema": "De Balie",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705172",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -30578,17 +29412,6 @@
       "source_slug": "coward-2026",
       "cinema": "EYE",
       "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702425",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Coward",
-      "year": 2026,
-      "source_slug": "coward-2026",
-      "cinema": "EYE",
-      "city": "amsterdam",
       "start": "2026-12-13T19:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229814175",
       "rating": null,
@@ -30867,17 +29690,6 @@
       "start": "2026-12-14T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229813921",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "EYE",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702440",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -31172,17 +29984,6 @@
       "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
       "cinema": "EYE",
       "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702458",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
-      "cinema": "EYE",
-      "city": "amsterdam",
       "start": "2026-12-09T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229702446",
       "rating": 8.2,
@@ -31230,17 +30031,6 @@
       "start": "2026-12-12T16:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229724454",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "EYE",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702459",
-      "rating": 7.6,
       "source": "filmladder"
     },
     {
@@ -31640,17 +30430,6 @@
       "source": "filmladder"
     },
     {
-      "title": "The Devils",
-      "year": 1971,
-      "source_slug": "the-devils-1971",
-      "cinema": "EYE",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702489",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
       "title": "The Diary of a Chambermaid",
       "year": 2026,
       "source_slug": "the-diary-of-a-chambermaid-2026",
@@ -31769,17 +30548,6 @@
       "start": "2026-12-13T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229124460",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Vier minus drei",
-      "year": 2026,
-      "source_slug": "vier-minus-drei-2026",
-      "cinema": "EYE",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702497",
-      "rating": 7.6,
       "source": "filmladder"
     },
     {
@@ -32294,17 +31062,6 @@
       "source_slug": "the-only-living-pickpocket-in-new-york-2026",
       "cinema": "FC Hyena",
       "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705091",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "source_slug": "the-only-living-pickpocket-in-new-york-2026",
-      "cinema": "FC Hyena",
-      "city": "amsterdam",
       "start": "2026-12-09T12:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705025",
       "rating": 7.3,
@@ -32536,31 +31293,9 @@
       "source_slug": "andiamo-a-bere-l-ultima-2025",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689161",
-      "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Andiamo a bere l'ultima",
-      "year": 2025,
-      "source_slug": "andiamo-a-bere-l-ultima-2025",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-09T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689199",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689160",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -33196,17 +31931,6 @@
       "source_slug": "fatherland-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689155",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-08T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689176",
       "rating": 7.3,
@@ -33342,17 +32066,6 @@
       "start": "2026-12-14T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229826885",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689145",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -33548,17 +32261,6 @@
       "source_slug": "foret-ivre-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689156",
-      "rating": 6.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Forêt ivre",
-      "year": 2026,
-      "source_slug": "foret-ivre-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-09T13:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689194",
       "rating": 6.2,
@@ -33669,17 +32371,6 @@
       "source_slug": "heysel-85-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689143",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Heysel 85",
-      "year": 2026,
-      "source_slug": "heysel-85-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-09T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689200",
       "rating": 6.8,
@@ -33705,17 +32396,6 @@
       "start": "2026-12-14T19:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1227370282",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689152",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -33859,17 +32539,6 @@
       "start": "2026-12-14T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229826833",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689146",
-      "rating": 7.6,
       "source": "filmladder"
     },
     {
@@ -34065,31 +32734,9 @@
       "source_slug": "naza-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689144",
-      "rating": 8.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Naza",
-      "year": 2026,
-      "source_slug": "naza-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-09T11:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689182",
       "rating": 8.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": 2026,
-      "source_slug": "paper-tiger-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689159",
-      "rating": 7.0,
       "source": "filmladder"
     },
     {
@@ -34197,31 +32844,9 @@
       "source_slug": "primetime-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689157",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Primetime",
-      "year": 2026,
-      "source_slug": "primetime-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-09T13:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689195",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689147",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -35506,17 +34131,6 @@
       "source_slug": "wild-horse-nine-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689158",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-08T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689179",
       "rating": 8.1,
@@ -35770,17 +34384,6 @@
       "source_slug": "youri-2026",
       "cinema": "Filmhallen",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689142",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Youri",
-      "year": 2026,
-      "source_slug": "youri-2026",
-      "cinema": "Filmhallen",
-      "city": "amsterdam",
       "start": "2026-12-09T11:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689181",
       "rating": 7.6,
@@ -35971,17 +34574,6 @@
       "start": "2026-12-14T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812769",
       "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "Het Ketelhuis",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689459",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -36353,17 +34945,6 @@
       "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
       "cinema": "Het Ketelhuis",
       "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229582059",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
-      "cinema": "Het Ketelhuis",
-      "city": "amsterdam",
       "start": "2026-12-13T15:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812752",
       "rating": 8.2,
@@ -36499,17 +35080,6 @@
       "start": "2026-12-13T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812755",
       "rating": 6.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Nagi Notes",
-      "year": 2026,
-      "source_slug": "nagi-notes-2026",
-      "cinema": "Het Ketelhuis",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689460",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -36763,17 +35333,6 @@
       "start": "2026-12-14T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812763",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Time and Water",
-      "year": 2026,
-      "source_slug": "time-and-water-2026",
-      "cinema": "Het Ketelhuis",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689469",
-      "rating": 6.9,
       "source": "filmladder"
     },
     {
@@ -37904,17 +36463,6 @@
       "source_slug": "about-time-2013",
       "cinema": "LAB111",
       "city": "amsterdam",
-      "start": "2026-12-08T10:35:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229633225",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "About Time",
-      "year": 2013,
-      "source_slug": "about-time-2013",
-      "cinema": "LAB111",
-      "city": "amsterdam",
       "start": "2026-12-12T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229380386",
       "rating": 7.8,
@@ -37929,17 +36477,6 @@
       "start": "2026-12-12T10:05:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229763352",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Boyhood",
-      "year": 2014,
-      "source_slug": "boyhood-2014",
-      "cinema": "LAB111",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:05:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229633226",
-      "rating": 7.9,
       "source": "filmladder"
     },
     {
@@ -38333,17 +36870,6 @@
       "source_slug": "ida-2013",
       "cinema": "LAB111",
       "city": "amsterdam",
-      "start": "2026-12-08T10:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229633236",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ida",
-      "year": 2013,
-      "source_slug": "ida-2013",
-      "cinema": "LAB111",
-      "city": "amsterdam",
       "start": "2026-12-09T10:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229633248",
       "rating": 7.4,
@@ -38504,17 +37030,6 @@
       "source": "filmladder"
     },
     {
-      "title": "L'année dernière à Marienbad",
-      "year": 1961,
-      "source_slug": "l-annee-derniere-a-marienbad-1961",
-      "cinema": "LAB111",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229633232",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
       "title": "Labyrinth",
       "year": 1987,
       "source_slug": "labyrinth-1987",
@@ -38588,17 +37103,6 @@
       "city": "amsterdam",
       "start": "2026-12-13T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229774255",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Loveless",
-      "year": 2017,
-      "source_slug": "loveless-2017",
-      "cinema": "LAB111",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229633237",
       "rating": 7.6,
       "source": "filmladder"
     },
@@ -39139,17 +37643,6 @@
       "start": "2026-12-13T14:25:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229774250",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Terminator",
-      "year": 1984,
-      "source_slug": "the-terminator-1984",
-      "cinema": "LAB111",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:05:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229633231",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -39785,17 +38278,6 @@
       "source_slug": "de-tatta-s-daan-2026",
       "cinema": "Pathé Amsterdam Noord",
       "city": "amsterdam",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710929",
-      "rating": 5.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "De Tatta's: Daan",
-      "year": 2026,
-      "source_slug": "de-tatta-s-daan-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
       "start": "2026-12-08T16:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710930",
       "rating": 5.2,
@@ -40060,17 +38542,6 @@
       "source_slug": "disney-s-hexed-ov-2026",
       "cinema": "Pathé Amsterdam Noord",
       "city": "amsterdam",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710918",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
       "start": "2026-12-08T18:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710919",
       "rating": 6.6,
@@ -40184,17 +38655,6 @@
       "start": "2026-12-14T10:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229835131",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710779",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -40492,17 +38952,6 @@
       "start": "2026-12-13T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229184486",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710953",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -40921,28 +39370,6 @@
       "start": "2026-12-09T18:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229677765",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710699",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710700",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -41468,17 +39895,6 @@
       "source_slug": "ramayana-2026",
       "cinema": "Pathé Amsterdam Noord",
       "city": "amsterdam",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710937",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ramayana",
-      "year": 2026,
-      "source_slug": "ramayana-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
       "start": "2026-12-08T19:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710938",
       "rating": 8.2,
@@ -41548,17 +39964,6 @@
       "start": "2026-12-13T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229835137",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228652261",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -41933,39 +40338,6 @@
       "start": "2026-12-14T17:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229835096",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229834892",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710737",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710738",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -42755,17 +41127,6 @@
       "source_slug": "violent-night-2-2026",
       "cinema": "Pathé Amsterdam Noord",
       "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710813",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Amsterdam Noord",
-      "city": "amsterdam",
       "start": "2026-12-08T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710814",
       "rating": 6.4,
@@ -43143,17 +41504,6 @@
       "start": "2026-12-09T20:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710852",
       "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Aile Arasında 2",
-      "year": 2026,
-      "source_slug": "aile-arasinda-2-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706340",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -43822,17 +42172,6 @@
       "source_slug": "disney-s-hexed-nl-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706191",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-08T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706192",
       "rating": 6.6,
@@ -44152,17 +42491,6 @@
       "source_slug": "disney-s-hexed-ov-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706262",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-08T16:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706263",
       "rating": 6.6,
@@ -44419,28 +42747,6 @@
       "start": "2026-12-13T13:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830768",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706110",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706111",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -44735,17 +43041,6 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706290",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-09T10:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706291",
       "rating": null,
@@ -45032,17 +43327,6 @@
       "source_slug": "how-to-rob-a-bank-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706165",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-08T17:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706166",
       "rating": 6.5,
@@ -45189,17 +43473,6 @@
       "start": "2026-12-14T18:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830640",
       "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": 2026,
-      "source_slug": "i-play-rocky-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706300",
-      "rating": 8.2,
       "source": "filmladder"
     },
     {
@@ -45373,17 +43646,6 @@
       "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706151",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-09T10:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706152",
       "rating": null,
@@ -45519,17 +43781,6 @@
       "start": "2026-12-09T18:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705945",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705994",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -46429,17 +44680,6 @@
       "source_slug": "the-cat-in-the-hat-nl-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705966",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)2D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-08T14:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705968",
       "rating": null,
@@ -46638,17 +44878,6 @@
       "source_slug": "the-cat-in-the-hat-nl-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229705967",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)3D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-09T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229705969",
       "rating": null,
@@ -46717,17 +44946,6 @@
       "city": "amsterdam",
       "start": "2026-12-14T12:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830453",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (OV)",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-ov-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706207",
       "rating": null,
       "source": "filmladder"
     },
@@ -46847,42 +45065,9 @@
       "source_slug": "the-further-mis-adventures-of-cliff-booth-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706308",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Further Mis-Adventures of Cliff BoothIMAX",
-      "year": 2026,
-      "source_slug": "the-further-mis-adventures-of-cliff-booth-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-09T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706309",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706053",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706054",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -47727,17 +45912,6 @@
       "source_slug": "violent-night-2-2026",
       "cinema": "Pathé Arena",
       "city": "amsterdam",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706136",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Arena",
-      "city": "amsterdam",
       "start": "2026-12-08T15:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706137",
       "rating": 6.4,
@@ -48167,17 +46341,6 @@
       "source_slug": "club-kid-2026",
       "cinema": "Pathé City",
       "city": "amsterdam",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706672",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
       "start": "2026-12-08T18:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706673",
       "rating": 8.1,
@@ -48423,17 +46586,6 @@
       "start": "2026-12-14T11:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831153",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706638",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -48750,17 +46902,6 @@
       "source_slug": "i-play-rocky-2026",
       "cinema": "Pathé City",
       "city": "amsterdam",
-      "start": "2026-12-08T11:35:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706723",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": 2026,
-      "source_slug": "i-play-rocky-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
       "start": "2026-12-09T12:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706724",
       "rating": 8.2,
@@ -48797,28 +46938,6 @@
       "start": "2026-12-13T12:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831186",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706545",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706546",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -49152,28 +47271,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228651799",
-      "rating": 7.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "Spinoza",
-      "year": 2026,
-      "source_slug": "spinoza-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706647",
-      "rating": 6.7,
-      "source": "filmladder"
-    },
-    {
       "title": "Spinoza",
       "year": 2026,
       "source_slug": "spinoza-2026",
@@ -49402,28 +47499,6 @@
       "start": "2026-12-14T19:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831124",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706584",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706585",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -49842,17 +47917,6 @@
       "start": "2026-12-14T20:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831064",
       "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "year": 2001,
-      "source_slug": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
-      "cinema": "Pathé City",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706525",
-      "rating": 8.9,
       "source": "filmladder"
     },
     {
@@ -50389,17 +48453,6 @@
       "source_slug": "buddy-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T11:05:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707151",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Buddy",
-      "year": 2026,
-      "source_slug": "buddy-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-08T21:55:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229707152",
       "rating": 6.5,
@@ -50510,17 +48563,6 @@
       "source_slug": "carnaval-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706950",
-      "rating": 6.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Carnaval",
-      "year": 2026,
-      "source_slug": "carnaval-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-08T21:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706951",
       "rating": 6.2,
@@ -50568,17 +48610,6 @@
       "start": "2026-12-13T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229674365",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707063",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -51148,17 +49179,6 @@
       "source_slug": "disney-s-hexed-ov-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707103",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-08T14:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229707104",
       "rating": 6.6,
@@ -51327,17 +49347,6 @@
       "start": "2026-12-13T13:35:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831546",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706868",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -51676,17 +49685,6 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707120",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-09T11:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229707121",
       "rating": null,
@@ -51745,28 +49743,6 @@
       "start": "2026-12-14T11:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831559",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Hope",
-      "year": 2026,
-      "source_slug": "hope-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:55:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229794714",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Hope",
-      "year": 2026,
-      "source_slug": "hope-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707017",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -52072,17 +50048,6 @@
       "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706913",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-08T14:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706914",
       "rating": null,
@@ -52339,17 +50304,6 @@
       "start": "2026-12-14T18:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831409",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706772",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -53106,17 +51060,6 @@
       "source_slug": "the-cat-in-the-hat-nl-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706749",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)3D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-09T13:35:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706751",
       "rating": null,
@@ -53130,28 +51073,6 @@
       "city": "amsterdam",
       "start": "2026-12-09T15:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706752",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (OV)",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-ov-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707005",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (OV)",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-ov-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:35:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707006",
       "rating": null,
       "source": "filmladder"
     },
@@ -53274,28 +51195,6 @@
       "start": "2026-12-14T19:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229831208",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706828",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706829",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -54184,17 +52083,6 @@
       "source_slug": "violent-night-2-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706892",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-08T15:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706893",
       "rating": 6.4,
@@ -54558,17 +52446,6 @@
       "source_slug": "wildwood-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T12:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706974",
-      "rating": 8.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wildwood",
-      "year": 2026,
-      "source_slug": "wildwood-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-08T17:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706975",
       "rating": 8.6,
@@ -54723,17 +52600,6 @@
       "source_slug": "yugly-2026",
       "cinema": "Pathé de Munt",
       "city": "amsterdam",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229707025",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Yugly",
-      "year": 2026,
-      "source_slug": "yugly-2026",
-      "cinema": "Pathé de Munt",
-      "city": "amsterdam",
       "start": "2026-12-09T14:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229707026",
       "rating": null,
@@ -54770,17 +52636,6 @@
       "start": "2026-12-13T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229183854",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706501",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -54946,17 +52801,6 @@
       "start": "2026-12-14T21:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830979",
       "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706471",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -55163,28 +53007,6 @@
       "source_slug": "disney-s-hexed-ov-2026",
       "cinema": "Pathé Tuschinski",
       "city": "amsterdam",
-      "start": "2026-12-08T10:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706486",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706487",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
       "start": "2026-12-08T15:05:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706488",
       "rating": 6.6,
@@ -55210,17 +53032,6 @@
       "start": "2026-12-11T15:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830966",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706443",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -55394,17 +53205,6 @@
       "source_slug": "fjord-2026",
       "cinema": "Pathé Tuschinski",
       "city": "amsterdam",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706518",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
       "start": "2026-12-08T20:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706519",
       "rating": 7.5,
@@ -55570,17 +53370,6 @@
       "source_slug": "paper-tiger-2026",
       "cinema": "Pathé Tuschinski",
       "city": "amsterdam",
-      "start": "2026-12-08T12:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706408",
-      "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": 2026,
-      "source_slug": "paper-tiger-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
       "start": "2026-12-08T14:55:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706409",
       "rating": 7.0,
@@ -55661,17 +53450,6 @@
       "start": "2026-12-14T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830894",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Primetime",
-      "year": 2026,
-      "source_slug": "primetime-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T09:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706454",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -55980,28 +53758,6 @@
       "start": "2026-12-14T18:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229830940",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T10:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706393",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706394",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -56395,17 +54151,6 @@
       "source_slug": "wild-horse-nine-2026",
       "cinema": "Pathé Tuschinski",
       "city": "amsterdam",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229706421",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Pathé Tuschinski",
-      "city": "amsterdam",
       "start": "2026-12-08T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229706422",
       "rating": 8.1,
@@ -56541,17 +54286,6 @@
       "start": "2026-12-13T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229674124",
       "rating": 8.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "A Little Gray Wolf Will Come",
-      "year": 2026,
-      "source_slug": "a-little-gray-wolf-will-come-2026",
-      "cinema": "Rialto De Pijp",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703103",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -57088,17 +54822,6 @@
       "source_slug": "minotaur-2026",
       "cinema": "Rialto De Pijp",
       "city": "amsterdam",
-      "start": "2026-12-08T13:55:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703023",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Rialto De Pijp",
-      "city": "amsterdam",
       "start": "2026-12-08T21:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229702967",
       "rating": 7.6,
@@ -57286,17 +55009,6 @@
       "source_slug": "naza-2026",
       "cinema": "Rialto De Pijp",
       "city": "amsterdam",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703107",
-      "rating": 8.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Naza",
-      "year": 2026,
-      "source_slug": "naza-2026",
-      "cinema": "Rialto De Pijp",
-      "city": "amsterdam",
       "start": "2026-12-10T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229814562",
       "rating": 8.3,
@@ -57432,17 +55144,6 @@
       "start": "2026-12-14T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229814511",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Year of the Ghost",
-      "year": 2026,
-      "source_slug": "the-year-of-the-ghost-2026",
-      "cinema": "Rialto De Pijp",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703073",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -57619,17 +55320,6 @@
       "start": "2026-12-14T14:00:00+01:00",
       "tickets": "",
       "rating": 7.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "All of a Sudden",
-      "year": 2026,
-      "source_slug": "all-of-a-sudden-2026",
-      "cinema": "Rialto Silo",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "",
-      "rating": 7.9,
       "source": "filmladder"
     },
     {
@@ -57861,17 +55551,6 @@
       "start": "2026-12-14T16:15:00+01:00",
       "tickets": "",
       "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Donnie Darko",
-      "year": 2001,
-      "source_slug": "donnie-darko-2001",
-      "cinema": "Rialto Silo",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "",
-      "rating": 8.0,
       "source": "filmladder"
     },
     {
@@ -58323,17 +56002,6 @@
       "start": "2026-12-09T19:00:00+01:00",
       "tickets": "",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Rialto Silo",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "",
-      "rating": 7.6,
       "source": "filmladder"
     },
     {
@@ -59046,17 +56714,6 @@
       "source_slug": "time-and-water-2026",
       "cinema": "Rialto Silo",
       "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "",
-      "rating": 6.9,
-      "source": "filmladder"
-    },
-    {
-      "title": "Time and Water",
-      "year": 2026,
-      "source_slug": "time-and-water-2026",
-      "cinema": "Rialto Silo",
-      "city": "amsterdam",
       "start": "2026-12-10T14:30:00+01:00",
       "tickets": "",
       "rating": 6.9,
@@ -59082,17 +56739,6 @@
       "start": "2026-12-14T19:00:00+01:00",
       "tickets": "",
       "rating": 6.9,
-      "source": "filmladder"
-    },
-    {
-      "title": "Whispers in May",
-      "year": 2026,
-      "source_slug": "whispers-in-may-2026",
-      "cinema": "Rialto Silo",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -60047,17 +57693,6 @@
       "source_slug": "club-kid-2026",
       "cinema": "Studio/K",
       "city": "amsterdam",
-      "start": "2026-12-08T13:25:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704028",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "Studio/K",
-      "city": "amsterdam",
       "start": "2026-12-08T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229704044",
       "rating": 8.1,
@@ -60215,28 +57850,6 @@
       "start": "2026-12-12T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229784797",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Studio/K",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:35:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704025",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Studio/K",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704032",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -60487,17 +58100,6 @@
       "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
       "cinema": "Studio/K",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704020",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
-      "cinema": "Studio/K",
-      "city": "amsterdam",
       "start": "2026-12-09T13:05:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229704053",
       "rating": 8.2,
@@ -60556,17 +58158,6 @@
       "start": "2026-12-14T16:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229828496",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Studio/K",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:25:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704030",
-      "rating": 7.6,
       "source": "filmladder"
     },
     {
@@ -60644,17 +58235,6 @@
       "start": "2026-12-14T20:55:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229828506",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Naza",
-      "year": 2026,
-      "source_slug": "naza-2026",
-      "cinema": "Studio/K",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:35:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704023",
-      "rating": 8.3,
       "source": "filmladder"
     },
     {
@@ -61125,17 +58705,6 @@
       "source_slug": "behemoth-2026",
       "cinema": "The Movies",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688924",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "The Movies",
-      "city": "amsterdam",
       "start": "2026-12-08T15:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688918",
       "rating": 7.2,
@@ -61334,17 +58903,6 @@
       "source_slug": "club-kid-2026",
       "cinema": "The Movies",
       "city": "amsterdam",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688923",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "The Movies",
-      "city": "amsterdam",
       "start": "2026-12-08T20:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688931",
       "rating": 8.1,
@@ -61480,17 +59038,6 @@
       "start": "2026-12-13T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1227009214",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "The Movies",
-      "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688907",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -62027,17 +59574,6 @@
       "source_slug": "primetime-2026",
       "cinema": "The Movies",
       "city": "amsterdam",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688925",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Primetime",
-      "year": 2026,
-      "source_slug": "primetime-2026",
-      "cinema": "The Movies",
-      "city": "amsterdam",
       "start": "2026-12-09T11:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688943",
       "rating": 6.8,
@@ -62049,31 +59585,9 @@
       "source_slug": "queen-at-sea-2026",
       "cinema": "The Movies",
       "city": "amsterdam",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688908",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "The Movies",
-      "city": "amsterdam",
       "start": "2026-12-09T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688927",
       "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "The Movies",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688921",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -62305,17 +59819,6 @@
       "start": "2026-12-14T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229814830",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "source_slug": "the-only-living-pickpocket-in-new-york-2026",
-      "cinema": "The Movies",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688922",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -62830,17 +60333,6 @@
       "source_slug": "behemoth-2026",
       "cinema": "Vue Amsterdam",
       "city": "amsterdam",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841854",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
       "start": "2026-12-08T19:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841855",
       "rating": 7.2,
@@ -63097,17 +60589,6 @@
       "start": "2026-12-14T13:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841622",
       "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841599",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -63426,17 +60907,6 @@
       "city": "amsterdam",
       "start": "2026-12-14T15:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841749",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841561",
       "rating": 6.6,
       "source": "filmladder"
     },
@@ -63798,17 +61268,6 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Vue Amsterdam",
       "city": "amsterdam",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841797",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
       "start": "2026-12-09T12:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841798",
       "rating": null,
@@ -64040,17 +61499,6 @@
       "source_slug": "how-to-rob-a-bank-2026",
       "cinema": "Vue Amsterdam",
       "city": "amsterdam",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841660",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
       "start": "2026-12-09T21:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841661",
       "rating": 6.5,
@@ -64098,17 +61546,6 @@
       "start": "2026-12-13T15:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841686",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841586",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -64252,17 +61689,6 @@
       "start": "2026-12-09T17:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841810",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841624",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -64681,17 +62107,6 @@
       "start": "2026-12-13T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841560",
       "rating": 5.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Paper Tiger",
-      "year": 2026,
-      "source_slug": "paper-tiger-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841767",
-      "rating": 7.0,
       "source": "filmladder"
     },
     {
@@ -65341,28 +62756,6 @@
       "start": "2026-12-14T20:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841787",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841312",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841313",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -66471,17 +63864,6 @@
       "source_slug": "violent-night-2-2026",
       "cinema": "Vue Amsterdam",
       "city": "amsterdam",
-      "start": "2026-12-08T13:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229841664",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Vue Amsterdam",
-      "city": "amsterdam",
       "start": "2026-12-08T16:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229841665",
       "rating": 6.4,
@@ -66757,17 +64139,6 @@
       "source_slug": "behemoth-2026",
       "cinema": "Fraterhuis",
       "city": "zwolle",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688171",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Behemoth!",
-      "year": 2026,
-      "source_slug": "behemoth-2026",
-      "cinema": "Fraterhuis",
-      "city": "zwolle",
       "start": "2026-12-09T20:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688183",
       "rating": 7.2,
@@ -66837,17 +64208,6 @@
       "start": "2026-12-13T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812700",
       "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Fraterhuis",
-      "city": "zwolle",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688170",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -67621,17 +64981,6 @@
       "source": "filmladder"
     },
     {
-      "title": "De Tatta's: Daan",
-      "year": 2026,
-      "source_slug": "de-tatta-s-daan-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709918",
-      "rating": 5.2,
-      "source": "filmladder"
-    },
-    {
       "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
       "year": 2026,
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
@@ -67739,17 +65088,6 @@
       "start": "2026-12-14T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834425",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709857",
-      "rating": 6.6,
       "source": "filmladder"
     },
     {
@@ -67967,17 +65305,6 @@
       "source_slug": "ebenezer-2026",
       "cinema": "Pathé Zwolle",
       "city": "zwolle",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709766",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
       "start": "2026-12-08T15:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709767",
       "rating": 7.2,
@@ -68187,31 +65514,9 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé Zwolle",
       "city": "zwolle",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709922",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
       "start": "2026-12-09T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709923",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
-      "source_slug": "godzilla-minus-zero-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709930",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -68278,17 +65583,6 @@
       "start": "2026-12-14T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834386",
       "rating": 7.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709805",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -68366,28 +65660,6 @@
       "start": "2026-12-14T14:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834354",
       "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": 2026,
-      "source_slug": "i-play-rocky-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T12:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709925",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709798",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -68660,31 +65932,9 @@
       "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
       "cinema": "Pathé Zwolle",
       "city": "zwolle",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709662",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
       "start": "2026-12-08T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229677150",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709691",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -69155,17 +66405,6 @@
       "source_slug": "the-cat-in-the-hat-nl-2026",
       "cinema": "Pathé Zwolle",
       "city": "zwolle",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709674",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cat in the Hat (NL)2D",
-      "year": 2026,
-      "source_slug": "the-cat-in-the-hat-nl-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
       "start": "2026-12-08T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709675",
       "rating": null,
@@ -69312,28 +66551,6 @@
       "start": "2026-12-14T13:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834216",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709736",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709737",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -70046,17 +67263,6 @@
       "source_slug": "violent-night-2-2026",
       "cinema": "Pathé Zwolle",
       "city": "zwolle",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709784",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
       "start": "2026-12-08T17:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709785",
       "rating": 6.4,
@@ -70346,17 +67552,6 @@
       "start": "2026-12-13T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834382",
       "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wildwood",
-      "year": 2026,
-      "source_slug": "wildwood-2026",
-      "cinema": "Pathé Zwolle",
-      "city": "zwolle",
-      "start": "2026-12-08T12:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709845",
-      "rating": 8.6,
       "source": "filmladder"
     },
     {
@@ -70739,28 +67934,6 @@
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
       "cinema": "Kinepolis Almere",
       "city": "almere",
-      "start": "2026-12-08T10:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704714",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704716",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
       "start": "2026-12-09T10:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229704726",
       "rating": null,
@@ -70885,17 +68058,6 @@
       "start": "2026-12-14T12:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229828860",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (NL)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-nl-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700636",
-      "rating": 6.6,
       "source": "filmladder"
     },
     {
@@ -71082,17 +68244,6 @@
       "city": "almere",
       "start": "2026-12-14T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229825622",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)2D",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700635",
       "rating": 6.6,
       "source": "filmladder"
     },
@@ -71314,17 +68465,6 @@
       "start": "2026-12-13T13:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229368611",
       "rating": 8.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T10:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700917",
-      "rating": 7.2,
       "source": "filmladder"
     },
     {
@@ -71575,31 +68715,9 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Kinepolis Almere",
       "city": "almere",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703562",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
       "start": "2026-12-09T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703572",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703339",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -71886,28 +69004,6 @@
       "start": "2026-12-14T15:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229826326",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T10:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702272",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229702270",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -72400,17 +69496,6 @@
       "source_slug": "the-further-mis-adventures-of-cliff-booth-2026",
       "cinema": "Kinepolis Almere",
       "city": "almere",
-      "start": "2026-12-08T12:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703223",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Further Mis-Adventures of Cliff Booth2D",
-      "year": 2026,
-      "source_slug": "the-further-mis-adventures-of-cliff-booth-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
       "start": "2026-12-08T16:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703225",
       "rating": 7.8,
@@ -72425,17 +69510,6 @@
       "start": "2026-12-08T20:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703226",
       "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700175",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -72884,17 +69958,6 @@
       "source_slug": "wen-er-maar-aan-2026",
       "cinema": "Kinepolis Almere",
       "city": "almere",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700204",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wen Er Maar Aan",
-      "year": 2026,
-      "source_slug": "wen-er-maar-aan-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
       "start": "2026-12-10T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229825248",
       "rating": 6.5,
@@ -72986,17 +70049,6 @@
       "start": "2026-12-14T18:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229825364",
       "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Kinepolis Almere",
-      "city": "almere",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704423",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -73181,17 +70233,6 @@
       "source_slug": "carnaval-2026",
       "cinema": "Pathé Ede",
       "city": "ede",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710099",
-      "rating": 6.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Carnaval",
-      "year": 2026,
-      "source_slug": "carnaval-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
       "start": "2026-12-09T12:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710100",
       "rating": 6.2,
@@ -73294,17 +70335,6 @@
       "start": "2026-12-14T19:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229184397",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "De Tatta's: Daan",
-      "year": 2026,
-      "source_slug": "de-tatta-s-daan-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710175",
-      "rating": 5.2,
       "source": "filmladder"
     },
     {
@@ -73687,17 +70717,6 @@
       "source_slug": "ebenezer-2026",
       "cinema": "Pathé Ede",
       "city": "ede",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710040",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
       "start": "2026-12-08T16:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710041",
       "rating": 7.2,
@@ -73929,31 +70948,9 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé Ede",
       "city": "ede",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710179",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
       "start": "2026-12-09T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710180",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
-      "source_slug": "godzilla-minus-zero-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710183",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -73987,17 +70984,6 @@
       "start": "2026-12-14T21:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834636",
       "rating": 7.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710075",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -74053,28 +71039,6 @@
       "start": "2026-12-09T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710181",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T10:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710066",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710067",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -74402,31 +71366,9 @@
       "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
       "cinema": "Pathé Ede",
       "city": "ede",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709942",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "source_slug": "le-fabuleux-destin-d-amelie-poulain-2001",
-      "cinema": "Pathé Ede",
-      "city": "ede",
       "start": "2026-12-09T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229677307",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709971",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -74680,17 +71622,6 @@
       "start": "2026-12-13T10:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834695",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228652230",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -74999,28 +71930,6 @@
       "start": "2026-12-12T15:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229834462",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710012",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
-      "start": "2026-12-08T12:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710013",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -75513,17 +72422,6 @@
       "source_slug": "violent-night-2-2026",
       "cinema": "Pathé Ede",
       "city": "ede",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229710052",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Ede",
-      "city": "ede",
       "start": "2026-12-08T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229710053",
       "rating": 6.4,
@@ -75934,17 +72832,6 @@
       "start": "2026-12-12T15:15:00+01:00",
       "tickets": "",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Spinoza",
-      "year": 2026,
-      "source_slug": "spinoza-2026",
-      "cinema": "Cinema Amstelveen",
-      "city": "amstelveen",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "",
-      "rating": 6.7,
       "source": "filmladder"
     },
     {
@@ -76382,17 +73269,6 @@
       "source_slug": "fatherland-2026",
       "cinema": "MIMIK",
       "city": "deventer",
-      "start": "2026-12-08T13:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703179",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "MIMIK",
-      "city": "deventer",
       "start": "2026-12-08T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703244",
       "rating": 7.3,
@@ -76528,28 +73404,6 @@
       "start": "2026-12-09T10:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703192",
       "rating": 6.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "MIMIK",
-      "city": "deventer",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229414415",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "MIMIK",
-      "city": "deventer",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703234",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -77108,17 +73962,6 @@
       "source_slug": "queen-at-sea-2026",
       "cinema": "MIMIK",
       "city": "deventer",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703304",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "MIMIK",
-      "city": "deventer",
       "start": "2026-12-09T16:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229703303",
       "rating": 7.5,
@@ -77196,31 +74039,9 @@
       "source_slug": "stand-up-2026",
       "cinema": "MIMIK",
       "city": "deventer",
-      "start": "2026-12-08T10:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703338",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Stand Up",
-      "year": 2026,
-      "source_slug": "stand-up-2026",
-      "cinema": "MIMIK",
-      "city": "deventer",
       "start": "2026-12-14T13:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229828730",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "MIMIK",
-      "city": "deventer",
-      "start": "2026-12-08T12:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703318",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -77507,17 +74328,6 @@
       "start": "2026-12-13T18:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229828764",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Time and Water",
-      "year": 2026,
-      "source_slug": "time-and-water-2026",
-      "cinema": "MIMIK",
-      "city": "deventer",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229703361",
-      "rating": 6.9,
       "source": "filmladder"
     },
     {
@@ -78032,17 +74842,6 @@
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
       "cinema": "Vue Deventer",
       "city": "deventer",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229842600",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-      "year": 2026,
-      "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
-      "cinema": "Vue Deventer",
-      "city": "deventer",
       "start": "2026-12-09T12:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229842601",
       "rating": null,
@@ -78199,17 +74998,6 @@
       "city": "deventer",
       "start": "2026-12-14T15:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229842704",
-      "rating": 6.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Disney's Hexed (OV)",
-      "year": 2026,
-      "source_slug": "disney-s-hexed-ov-2026",
-      "cinema": "Vue Deventer",
-      "city": "deventer",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229842583",
       "rating": 6.6,
       "source": "filmladder"
     },
@@ -78486,17 +75274,6 @@
       "start": "2026-12-14T15:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229842596",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Laatbloeier",
-      "year": 2026,
-      "source_slug": "laatbloeier-2026",
-      "cinema": "Vue Deventer",
-      "city": "deventer",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229842663",
-      "rating": 6.8,
       "source": "filmladder"
     },
     {
@@ -78926,17 +75703,6 @@
       "start": "2026-12-08T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229842568",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Deventer",
-      "city": "deventer",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229842443",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -79655,17 +76421,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Club Kid",
-      "year": 2026,
-      "source_slug": "club-kid-2026",
-      "cinema": "AnnexCinema",
-      "city": "woerden",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
       "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
       "year": 2026,
       "source_slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-2026",
@@ -79740,17 +76495,6 @@
       "start": "2026-12-11T20:15:00+01:00",
       "tickets": "",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "AnnexCinema",
-      "city": "woerden",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -80070,17 +76814,6 @@
       "start": "2026-12-14T15:30:00+01:00",
       "tickets": "",
       "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "AnnexCinema",
-      "city": "woerden",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "",
-      "rating": 7.5,
       "source": "filmladder"
     },
     {
@@ -80463,17 +77196,6 @@
       "source_slug": "wen-er-maar-aan-2026",
       "cinema": "AnnexCinema",
       "city": "woerden",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wen Er Maar Aan",
-      "year": 2026,
-      "source_slug": "wen-er-maar-aan-2026",
-      "cinema": "AnnexCinema",
-      "city": "woerden",
       "start": "2026-12-10T15:30:00+01:00",
       "tickets": "",
       "rating": 6.5,
@@ -80609,17 +77331,6 @@
       "start": "2026-12-13T17:25:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812957",
       "rating": 7.7,
-      "source": "filmladder"
-    },
-    {
-      "title": "All of a Sudden",
-      "year": 2026,
-      "source_slug": "all-of-a-sudden-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T12:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688421",
-      "rating": 7.9,
       "source": "filmladder"
     },
     {
@@ -80936,17 +77647,6 @@
       "source_slug": "fatherland-2026",
       "cinema": "Focus Filmtheater Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T13:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688374",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T18:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688381",
       "rating": 7.3,
@@ -81079,17 +77779,6 @@
       "source_slug": "fjord-2026",
       "cinema": "Focus Filmtheater Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688373",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fjord",
-      "year": 2026,
-      "source_slug": "fjord-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T20:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688383",
       "rating": 7.5,
@@ -81214,17 +77903,6 @@
       "start": "2026-12-14T20:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812979",
       "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Forêt ivre",
-      "year": 2026,
-      "source_slug": "foret-ivre-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688351",
-      "rating": 6.2,
       "source": "filmladder"
     },
     {
@@ -81695,17 +78373,6 @@
       "source_slug": "queen-at-sea-2026",
       "cinema": "Focus Filmtheater Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688352",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
       "start": "2026-12-09T10:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688387",
       "rating": 7.5,
@@ -82036,17 +78703,6 @@
       "source_slug": "time-and-water-2026",
       "cinema": "Focus Filmtheater Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T10:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688349",
-      "rating": 6.9,
-      "source": "filmladder"
-    },
-    {
-      "title": "Time and Water",
-      "year": 2026,
-      "source_slug": "time-and-water-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
       "start": "2026-12-13T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812959",
       "rating": 6.9,
@@ -82159,17 +78815,6 @@
       "city": "arnhem",
       "start": "2026-12-09T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229688396",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wicker",
-      "year": 2026,
-      "source_slug": "wicker-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T10:50:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229688350",
       "rating": 7.2,
       "source": "filmladder"
     },
@@ -82292,17 +78937,6 @@
       "start": "2026-12-14T13:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812966",
       "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wildwood",
-      "year": 2026,
-      "source_slug": "wildwood-2026",
-      "cinema": "Focus Filmtheater Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229700966",
-      "rating": 8.6,
       "source": "filmladder"
     },
     {
@@ -82465,17 +79099,6 @@
       "source_slug": "buddy-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709411",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Buddy",
-      "year": 2026,
-      "source_slug": "buddy-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T22:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709412",
       "rating": 6.5,
@@ -82501,17 +79124,6 @@
       "start": "2026-12-12T22:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833996",
       "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "Carnaval",
-      "year": 2026,
-      "source_slug": "carnaval-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709301",
-      "rating": 6.2,
       "source": "filmladder"
     },
     {
@@ -83092,17 +79704,6 @@
       "source_slug": "ebenezer-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709228",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T17:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709229",
       "rating": 7.2,
@@ -83334,17 +79935,6 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709384",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-09T11:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709385",
       "rating": null,
@@ -83403,28 +79993,6 @@
       "start": "2026-12-14T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833987",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709275",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "source_slug": "how-to-rob-a-bank-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T13:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709276",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -83620,31 +80188,9 @@
       "source_slug": "i-play-rocky-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709389",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": 2026,
-      "source_slug": "i-play-rocky-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-09T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709390",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709262",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -83832,17 +80378,6 @@
       "start": "2026-12-12T16:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833724",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T13:40:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709158",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -84104,17 +80639,6 @@
       "source_slug": "other-mommy-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709209",
-      "rating": 5.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Other Mommy",
-      "year": 2026,
-      "source_slug": "other-mommy-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T21:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709210",
       "rating": 5.3,
@@ -84217,17 +80741,6 @@
       "start": "2026-12-13T13:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833992",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228652205",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -84533,17 +81046,6 @@
       "source_slug": "the-further-mis-adventures-of-cliff-booth-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709398",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Further Mis-Adventures of Cliff BoothIMAX",
-      "year": 2026,
-      "source_slug": "the-further-mis-adventures-of-cliff-booth-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T17:40:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709399",
       "rating": 7.8,
@@ -84602,17 +81104,6 @@
       "start": "2026-12-13T19:10:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833722",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709192",
-      "rating": 7.4,
       "source": "filmladder"
     },
     {
@@ -85534,17 +82025,6 @@
       "source_slug": "wild-horse-nine-2026",
       "cinema": "Pathé Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709310",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
       "start": "2026-12-09T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229709311",
       "rating": 8.1,
@@ -85581,17 +82061,6 @@
       "start": "2026-12-14T11:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833902",
       "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wildwood",
-      "year": 2026,
-      "source_slug": "wildwood-2026",
-      "cinema": "Pathé Arnhem",
-      "city": "arnhem",
-      "start": "2026-12-08T13:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229709318",
-      "rating": 8.6,
       "source": "filmladder"
     },
     {
@@ -86458,17 +82927,6 @@
       "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
       "cinema": "Vue Arnhem",
       "city": "arnhem",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229844701",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Vue Arnhem",
-      "city": "arnhem",
       "start": "2026-12-08T16:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229844702",
       "rating": 7.4,
@@ -87206,28 +83664,6 @@
       "source_slug": "fatherland-2026",
       "cinema": "FilmKoepel",
       "city": "haarlem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689432",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689444",
-      "rating": 7.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
       "start": "2026-12-08T18:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689450",
       "rating": 7.3,
@@ -87569,17 +84005,6 @@
       "source_slug": "foret-ivre-2026",
       "cinema": "FilmKoepel",
       "city": "haarlem",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689429",
-      "rating": 6.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Forêt ivre",
-      "year": 2026,
-      "source_slug": "foret-ivre-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
       "start": "2026-12-09T11:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689490",
       "rating": 6.2,
@@ -87616,17 +84041,6 @@
       "start": "2026-12-14T12:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229827719",
       "rating": 6.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "George Michael: The Faith Tour",
-      "year": 2026,
-      "source_slug": "george-michael-the-faith-tour-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689445",
-      "rating": 8.5,
       "source": "filmladder"
     },
     {
@@ -87690,17 +84104,6 @@
       "source_slug": "heysel-85-2026",
       "cinema": "FilmKoepel",
       "city": "haarlem",
-      "start": "2026-12-08T11:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689428",
-      "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Heysel 85",
-      "year": 2026,
-      "source_slug": "heysel-85-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
       "start": "2026-12-09T11:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689488",
       "rating": 6.8,
@@ -87737,17 +84140,6 @@
       "start": "2026-12-14T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229827680",
       "rating": 6.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": 2026,
-      "source_slug": "i-play-rocky-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689431",
-      "rating": 8.2,
       "source": "filmladder"
     },
     {
@@ -88224,17 +84616,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Queen at Sea",
-      "year": 2026,
-      "source_slug": "queen-at-sea-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689430",
-      "rating": 7.5,
-      "source": "filmladder"
-    },
-    {
       "title": "The Cat in the Hat (NL)",
       "year": 2026,
       "source_slug": "the-cat-in-the-hat-nl-2026",
@@ -88265,17 +84646,6 @@
       "start": "2026-12-13T14:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229827621",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689446",
-      "rating": 7.8,
       "source": "filmladder"
     },
     {
@@ -88933,31 +85303,9 @@
       "source_slug": "wicker-2026",
       "cinema": "FilmKoepel",
       "city": "haarlem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689433",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wicker",
-      "year": 2026,
-      "source_slug": "wicker-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
       "start": "2026-12-09T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229689498",
       "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "FilmKoepel",
-      "city": "haarlem",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229689427",
-      "rating": 8.1,
       "source": "filmladder"
     },
     {
@@ -90880,17 +87228,6 @@
       "source_slug": "ebenezer-2026",
       "cinema": "Pathé Haarlem",
       "city": "haarlem",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708774",
-      "rating": 7.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Ebenezer",
-      "year": 2026,
-      "source_slug": "ebenezer-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
       "start": "2026-12-08T19:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708775",
       "rating": 7.2,
@@ -91166,17 +87503,6 @@
       "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
       "cinema": "Pathé Haarlem",
       "city": "haarlem",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708928",
-      "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-      "year": 2026,
-      "source_slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
       "start": "2026-12-09T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708929",
       "rating": null,
@@ -91353,17 +87679,6 @@
       "source_slug": "i-play-rocky-2026",
       "cinema": "Pathé Haarlem",
       "city": "haarlem",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708937",
-      "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": 2026,
-      "source_slug": "i-play-rocky-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
       "start": "2026-12-08T21:20:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708938",
       "rating": 8.2,
@@ -91455,17 +87770,6 @@
       "start": "2026-12-14T12:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833550",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Juf Braaksel en het Meesterbrein",
-      "year": 2026,
-      "source_slug": "juf-braaksel-en-het-meesterbrein-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708809",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -91664,17 +87968,6 @@
       "start": "2026-12-09T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229676569",
       "rating": 8.2,
-      "source": "filmladder"
-    },
-    {
-      "title": "Meet the Parents: Focker-In-Law",
-      "year": 2026,
-      "source_slug": "meet-the-parents-focker-in-law-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
-      "start": "2026-12-08T12:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708715",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -91950,17 +88243,6 @@
       "start": "2026-12-13T10:25:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833557",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "source_slug": "sense-and-sensibility-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1228652188",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -92442,17 +88724,6 @@
       "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
       "cinema": "Pathé Haarlem",
       "city": "haarlem",
-      "start": "2026-12-08T11:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708744",
-      "rating": 7.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping2D",
-      "year": 2026,
-      "source_slug": "the-hunger-games-sunrise-on-the-reaping-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
       "start": "2026-12-08T15:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708745",
       "rating": 7.4,
@@ -92822,17 +89093,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Verity",
-      "year": 2026,
-      "source_slug": "verity-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
-      "start": "2026-12-08T11:20:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708798",
-      "rating": 6.0,
-      "source": "filmladder"
-    },
-    {
       "title": "Victorian Psycho",
       "year": 2026,
       "source_slug": "victorian-psycho-2026",
@@ -92962,28 +89222,6 @@
       "start": "2026-12-14T21:50:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229833476",
       "rating": 6.3,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708789",
-      "rating": 6.4,
-      "source": "filmladder"
-    },
-    {
-      "title": "Violent Night 2",
-      "year": 2026,
-      "source_slug": "violent-night-2-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708790",
-      "rating": 6.4,
       "source": "filmladder"
     },
     {
@@ -93168,17 +89406,6 @@
       "source_slug": "wild-horse-nine-2026",
       "cinema": "Pathé Haarlem",
       "city": "haarlem",
-      "start": "2026-12-08T11:10:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229708844",
-      "rating": 8.1,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "year": 2026,
-      "source_slug": "wild-horse-nine-2026",
-      "cinema": "Pathé Haarlem",
-      "city": "haarlem",
       "start": "2026-12-08T17:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229708845",
       "rating": 8.1,
@@ -93347,17 +89574,6 @@
       "start": "2026-12-13T12:15:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812124",
       "rating": null,
-      "source": "filmladder"
-    },
-    {
-      "title": "Fatherland",
-      "year": 2026,
-      "source_slug": "fatherland-2026",
-      "cinema": "Schuur",
-      "city": "haarlem",
-      "start": "2026-12-08T13:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687664",
-      "rating": 7.3,
       "source": "filmladder"
     },
     {
@@ -93619,17 +89835,6 @@
       "source_slug": "minotaur-2026",
       "cinema": "Schuur",
       "city": "haarlem",
-      "start": "2026-12-08T13:30:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687689",
-      "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "Minotaur",
-      "year": 2026,
-      "source_slug": "minotaur-2026",
-      "cinema": "Schuur",
-      "city": "haarlem",
       "start": "2026-12-08T18:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229687681",
       "rating": 7.6,
@@ -93743,17 +89948,6 @@
       "start": "2026-12-13T10:45:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812170",
       "rating": 6.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "Nagi Notes",
-      "year": 2026,
-      "source_slug": "nagi-notes-2026",
-      "cinema": "Schuur",
-      "city": "haarlem",
-      "start": "2026-12-08T11:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687696",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
@@ -93974,17 +90168,6 @@
       "start": "2026-12-14T21:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229812147",
       "rating": 7.0,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Year of the Ghost",
-      "year": 2026,
-      "source_slug": "the-year-of-the-ghost-2026",
-      "cinema": "Schuur",
-      "city": "haarlem",
-      "start": "2026-12-08T11:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229687688",
-      "rating": null,
       "source": "filmladder"
     },
     {
@@ -94488,17 +90671,6 @@
       "source_slug": "the-cycle-of-love-2025",
       "cinema": "Kijkhuis",
       "city": "leiden",
-      "start": "2026-12-08T12:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704649",
-      "rating": 7.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "The Cycle of Love",
-      "year": 2025,
-      "source_slug": "the-cycle-of-love-2025",
-      "cinema": "Kijkhuis",
-      "city": "leiden",
       "start": "2026-12-08T18:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229704701",
       "rating": 7.8,
@@ -94579,17 +90751,6 @@
       "start": "2026-12-12T11:00:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229086861",
       "rating": 7.9,
-      "source": "filmladder"
-    },
-    {
-      "title": "Time and Water",
-      "year": 2026,
-      "source_slug": "time-and-water-2026",
-      "cinema": "Kijkhuis",
-      "city": "leiden",
-      "start": "2026-12-08T12:15:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704650",
-      "rating": 6.9,
       "source": "filmladder"
     },
     {
@@ -94700,17 +90861,6 @@
       "start": "2026-12-14T21:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229829474",
       "rating": 7.6,
-      "source": "filmladder"
-    },
-    {
-      "title": "A Little Gray Wolf Will Come",
-      "year": 2026,
-      "source_slug": "a-little-gray-wolf-will-come-2026",
-      "cinema": "Trianon",
-      "city": "leiden",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704636",
-      "rating": 7.7,
       "source": "filmladder"
     },
     {
@@ -95330,17 +91480,6 @@
       "source": "filmladder"
     },
     {
-      "title": "Nagi Notes",
-      "year": 2026,
-      "source_slug": "nagi-notes-2026",
-      "cinema": "Trianon",
-      "city": "leiden",
-      "start": "2026-12-08T12:00:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704635",
-      "rating": 6.5,
-      "source": "filmladder"
-    },
-    {
       "title": "Spinoza",
       "year": 2026,
       "source_slug": "spinoza-2026",
@@ -95613,17 +91752,6 @@
       "start": "2026-12-08T14:30:00+01:00",
       "tickets": "https://www.filmladder.nl/kaartjes/1229704631",
       "rating": 8.8,
-      "source": "filmladder"
-    },
-    {
-      "title": "Wen Er Maar Aan",
-      "year": 2026,
-      "source_slug": "wen-er-maar-aan-2026",
-      "cinema": "Trianon",
-      "city": "leiden",
-      "start": "2026-12-08T13:45:00+01:00",
-      "tickets": "https://www.filmladder.nl/kaartjes/1229704633",
-      "rating": 6.5,
       "source": "filmladder"
     },
     {
