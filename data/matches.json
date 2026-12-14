@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:48:14.426703+01:00",
+  "generated_at": "2026-12-14T16:20:04.357883+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,7 +112,7 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 3687,
+      "screenings": 3420,
       "scraped_at": "2026-12-11T19:32:57.516863+01:00",
       "reused": true,
       "ok": true
@@ -120,7 +120,7 @@
   },
   "problems": [],
   "watchlist_count": 34,
-  "screenings_count": 3687,
+  "screenings_count": 3420,
   "screenings_scraped_at": "2026-12-11T19:32:57.516863+01:00",
   "mode": "list-only",
   "watchlist": [
@@ -373,22 +373,6 @@
       },
       "check": false,
       "showings": [
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-14T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229825683",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-14T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229812353",
-          "source": "filmladder"
-        },
         {
           "cinema": "LAB111",
           "city": "Amsterdam",
@@ -740,14 +724,6 @@
       },
       "showings": [
         {
-          "cinema": "Vue Amsterdam",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-14T14:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229906645",
-          "source": "filmladder"
-        },
-        {
           "cinema": "Vue Apeldoorn",
           "city": "Apeldoorn",
           "travel_min": 30,
@@ -790,22 +766,6 @@
         "slug": "fabuleux-destin-d-amelie-poulain"
       },
       "showings": [
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-14T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229826833",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-14T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229827741",
-          "source": "filmladder"
-        },
         {
           "cinema": "The Movies",
           "city": "Amsterdam",
@@ -1069,25 +1029,6 @@
     },
     {
       "film": {
-        "title": "Yi Yi",
-        "year": 2000,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Yi%20Yi%202000/",
-        "slug": "yi-yi"
-      },
-      "showings": [
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-14T15:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229763336",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
         "title": "The Terminator",
         "year": 1984,
         "rating": 8.1,
@@ -1298,6 +1239,25 @@
           "travel_min": 35,
           "start": "2026-12-15T16:50:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229763337",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "The Devils",
+        "year": 1971,
+        "rating": 7.8,
+        "letterboxd": "https://letterboxd.com/search/films/The%20Devils%201971/",
+        "slug": "devils"
+      },
+      "showings": [
+        {
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2026-12-15T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229812303",
           "source": "filmladder"
         }
       ]
