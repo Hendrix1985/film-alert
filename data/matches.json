@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:20:04.357883+01:00",
+  "generated_at": "2026-12-14T17:59:28.444664+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,7 +112,7 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 3420,
+      "screenings": 3312,
       "scraped_at": "2026-12-11T19:32:57.516863+01:00",
       "reused": true,
       "ok": true
@@ -120,7 +120,7 @@
   },
   "problems": [],
   "watchlist_count": 34,
-  "screenings_count": 3420,
+  "screenings_count": 3312,
   "screenings_scraped_at": "2026-12-11T19:32:57.516863+01:00",
   "mode": "list-only",
   "watchlist": [
@@ -767,30 +767,6 @@
       },
       "showings": [
         {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-14T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229814771",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-14T16:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229828496",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-14T16:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229813431",
-          "source": "filmladder"
-        },
-        {
           "cinema": "Rialto VU",
           "city": "Amsterdam",
           "travel_min": 35,
@@ -1112,14 +1088,6 @@
         "slug": "donnie-darko"
       },
       "showings": [
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-14T16:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229830179",
-          "source": "filmladder"
-        },
         {
           "cinema": "LAB111",
           "city": "Amsterdam",
