@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:44:37.746118+01:00",
+  "generated_at": "2026-12-20T12:01:58.747770+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,16 +112,16 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 9388,
-      "scraped_at": "2026-12-15T08:44:37.746118+01:00",
+      "screenings": 8530,
+      "scraped_at": "2026-12-20T12:01:58.747770+01:00",
       "reused": false,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 34,
-  "screenings_count": 9388,
-  "screenings_scraped_at": "2026-12-15T08:44:37.746118+01:00",
+  "screenings_count": 8530,
+  "screenings_scraped_at": "2026-12-20T12:01:58.747770+01:00",
   "mode": "full",
   "watchlist": [
     {
@@ -366,526 +366,6 @@
   "matches": [
     {
       "film": {
-        "title": "Synecdoche, New York",
-        "year": 2008,
-        "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/",
-        "slug": "synecdoche-new-york"
-      },
-      "check": false,
-      "showings": [
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T10:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229774268",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-21T14:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803803",
-          "source": "filmladder"
-        }
-      ],
-      "new": false
-    },
-    {
-      "film": {
-        "title": "Persona",
-        "year": 1966,
-        "letterboxd": "https://letterboxd.com/film/persona/",
-        "slug": "persona"
-      },
-      "check": false,
-      "showings": [
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T10:50:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229774272",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Schuur",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-15T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229567954",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T13:45:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392306",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "MIMIK",
-          "city": "Deventer",
-          "travel_min": 45,
-          "start": "2026-12-15T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229763366",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T15:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229763338",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T17:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392202",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-15T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392410",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-15T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229825448",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392206",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T21:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392313",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-15T21:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392328",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392305",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229763339",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "MIMIK",
-          "city": "Deventer",
-          "travel_min": 45,
-          "start": "2026-12-16T16:20:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229828727",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto VU",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T16:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229814878",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-16T17:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229825378",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T17:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392316",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "de Sien",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-16T17:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229829870",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhuis Bussum",
-          "city": "Bussum",
-          "travel_min": 18,
-          "start": "2026-12-16T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229969894",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Het Ketelhuis",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229812878",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392207",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T21:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392430",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto De Pijp",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T11:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229961133",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T12:20:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803753",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-17T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229942726",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392458",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-17T14:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962204",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T17:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913101",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "de Sien",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-17T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962944",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229609279",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T13:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392459",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Het Ketelhuis",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T15:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229957938",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-18T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962151",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T21:20:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392460",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T10:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229644724",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-19T11:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962130",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto VU",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229958601",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229794694",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T15:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392462",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T16:00:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229609281",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-20T10:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229794695",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-20T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962229",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-20T10:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229860707",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-20T11:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229699763",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto VU",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-20T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229958604",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "de Sien",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-20T15:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962963",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-20T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392461",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-20T17:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229942724",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-20T18:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229961953",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-21T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803766",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhuis Bussum",
-          "city": "Bussum",
-          "travel_min": 18,
-          "start": "2026-12-21T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229969895",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-21T12:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229961939",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-21T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913098",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Fraterhuis",
-          "city": "Zwolle",
-          "travel_min": 35,
-          "start": "2026-12-21T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229942595",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "MIMIK",
-          "city": "Deventer",
-          "travel_min": 45,
-          "start": "2026-12-21T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229958289",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "de Sien",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-21T18:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962955",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-21T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392463",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-21T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229609285",
-          "source": "filmladder"
-        }
-      ],
-      "new": false
-    },
-    {
-      "film": {
         "title": "Fanny and Alexander",
         "year": 1982,
         "letterboxd": "https://letterboxd.com/film/fanny-and-alexander/",
@@ -893,150 +373,6 @@
       },
       "check": false,
       "showings": [
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-17T12:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392412",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-17T13:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962216",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Kriterion",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T17:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962634",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T19:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392322",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T20:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229860709",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T20:15:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-18T10:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392415",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Kriterion",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T12:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962652",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Lieve Vrouw",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-18T14:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229567575",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Springhaver",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-18T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962163",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-18T19:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229124591",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T20:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229137081",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229860708",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T13:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392321",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-19T13:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229566274",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-19T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392414",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Kriterion",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T14:50:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962658",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T20:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229824581",
-          "source": "filmladder"
-        },
         {
           "cinema": "Kriterion",
           "city": "Amsterdam",
@@ -1124,6 +460,502 @@
           "start": "2026-12-21T19:30:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1228730077",
           "source": "filmladder"
+        },
+        {
+          "cinema": "Schuur",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2026-12-22T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229567962",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-22T14:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961842",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T18:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229824582",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T19:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392323",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-22T19:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229124593",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-23T12:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961810",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "MIMIK",
+          "city": "Deventer",
+          "travel_min": 45,
+          "start": "2026-12-23T13:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229824807",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229860703",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2026-12-23T19:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392413",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T20:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229137083",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-24T15:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961748",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T17:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230050169",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T19:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392319",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-25T12:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229566165",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-25T12:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229985019",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-25T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229424907",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-25T19:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392325",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T14:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392318",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T20:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229442826",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-26T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229566162",
+          "source": "filmladder"
+        }
+      ],
+      "new": false
+    },
+    {
+      "film": {
+        "title": "Persona",
+        "year": 1966,
+        "letterboxd": "https://letterboxd.com/film/persona/",
+        "slug": "persona"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "Rialto VU",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-20T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229958604",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-20T15:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229962963",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Gigant",
+          "city": "Apeldoorn",
+          "travel_min": 30,
+          "start": "2026-12-20T17:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229942724",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-20T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961953",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-20T19:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392461",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803766",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhuis Bussum",
+          "city": "Bussum",
+          "travel_min": 18,
+          "start": "2026-12-21T11:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230091554",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-21T12:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961939",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T14:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913098",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Fraterhuis",
+          "city": "Zwolle",
+          "travel_min": 35,
+          "start": "2026-12-21T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229942595",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "MIMIK",
+          "city": "Deventer",
+          "travel_min": 45,
+          "start": "2026-12-21T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229958289",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-21T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229962955",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392463",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229609285",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto De Pijp",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961094",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T16:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913103",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Gigant",
+          "city": "Apeldoorn",
+          "travel_min": 30,
+          "start": "2026-12-22T18:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229942727",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-22T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961831",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T18:45:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229860705",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T13:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229794703",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2026-12-23T14:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229942399",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-23T14:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961798",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "MIMIK",
+          "city": "Deventer",
+          "travel_min": 45,
+          "start": "2026-12-23T17:10:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229748625",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Schuur",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2026-12-23T17:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229923664",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229609402",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-23T21:10:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229962951",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T14:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229483087",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T16:25:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913113",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-25T11:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961572",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-25T12:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230002188",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-25T16:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229483086",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T10:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230049963",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913118",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-26T12:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961517",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Gigant",
+          "city": "Apeldoorn",
+          "travel_min": 30,
+          "start": "2026-12-26T16:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229527434",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T17:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230050175",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T19:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913125",
+          "source": "filmladder"
+        }
+      ],
+      "new": false
+    },
+    {
+      "film": {
+        "title": "Synecdoche, New York",
+        "year": 2008,
+        "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/",
+        "slug": "synecdoche-new-york"
+      },
+      "check": false,
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T14:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803803",
+          "source": "filmladder"
         }
       ],
       "new": false
@@ -1141,12 +973,68 @@
           "cinema": "EYE",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-20T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229368704",
+          "start": "2026-12-23T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229368705",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-23T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229609271",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229984906",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229368701",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-25T11:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229494796",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-25T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229368703",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T11:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229368702",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229984907",
           "source": "filmladder"
         }
       ],
-      "new": true
+      "new": false
     }
   ],
   "recommendations": [
@@ -1160,43 +1048,38 @@
       },
       "showings": [
         {
-          "cinema": "Vue Apeldoorn",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-15T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229979736",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Vue Amersfoort",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-15T15:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229974751",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto VU",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T18:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229827468",
-          "source": "filmladder"
-        },
-        {
           "cinema": "Slachtstraat",
           "city": "Utrecht",
           "travel_min": 15,
-          "start": "2026-12-16T11:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229813321",
+          "start": "2026-12-25T20:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229392573",
           "source": "filmladder"
         },
         {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-19T10:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392479",
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-26T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724673",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Amadeus",
+        "year": 1984,
+        "rating": 8.4,
+        "letterboxd": "https://letterboxd.com/search/films/Amadeus%201984/",
+        "slug": "amadeus"
+      },
+      "showings": [
+        {
+          "cinema": "Filmhuis Bussum",
+          "city": "Bussum",
+          "travel_min": 18,
+          "start": "2026-12-22T10:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230090816",
           "source": "filmladder"
         }
       ]
@@ -1214,8 +1097,8 @@
           "cinema": "Filmhallen",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-18T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1227086123",
+          "start": "2026-12-22T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1227086125",
           "source": "filmladder"
         }
       ]
@@ -1229,454 +1112,6 @@
         "slug": "fabuleux-destin-d-amelie-poulain"
       },
       "showings": [
-        {
-          "cinema": "Pathé Zwolle",
-          "city": "Zwolle",
-          "travel_min": 35,
-          "start": "2026-12-15T10:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229834218",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Pathé Ede",
-          "city": "Ede",
-          "travel_min": 40,
-          "start": "2026-12-15T10:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229834463",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "MIMIK",
-          "city": "Deventer",
-          "travel_min": 45,
-          "start": "2026-12-15T10:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229828650",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-15T13:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229812271",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229826920",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229763359",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T15:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229813905",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T16:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229828527",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-15T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229827808",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-15T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229814847",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Trianon",
-          "city": "Leiden",
-          "travel_min": 60,
-          "start": "2026-12-15T16:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229829429",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-15T18:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229812310",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Schuur",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-16T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229812123",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T11:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229828549",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T13:15:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229827382",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Springhaver",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-16T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229813309",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T14:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229763363",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-16T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229827823",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Lieve Vrouw",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-16T20:35:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229813704",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-16T21:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229813285",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-17T13:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229942285",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T15:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229959623",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T15:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960195",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T16:15:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960950",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-17T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960619",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-17T21:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962186",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T21:25:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229848436",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-17T21:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229943999",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T12:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229941926",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T12:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229959584",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T13:00:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Springhaver",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-18T13:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962169",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T13:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229944005",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T15:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960238",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-18T15:50:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229942687",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960877",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-18T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960653",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "AnnexCinema",
-          "city": "Woerden",
-          "travel_min": 45,
-          "start": "2026-12-18T18:30:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto VU",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-18T21:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229958209",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Kijkhuis",
-          "city": "Leiden",
-          "travel_min": 60,
-          "start": "2026-12-19T09:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962059",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhuis Bussum",
-          "city": "Bussum",
-          "travel_min": 18,
-          "start": "2026-12-19T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229969312",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmtheater Hilversum",
-          "city": "Hilversum",
-          "travel_min": 20,
-          "start": "2026-12-19T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229942283",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T11:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960254",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T12:20:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229284806",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Lieve Vrouw",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-19T12:35:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229943874",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Het Ketelhuis",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T15:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229957989",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229959803",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "FilmKoepel",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-19T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229960686",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto VU",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T17:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229958122",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T18:00:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-19T18:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962068",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T21:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229944027",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Kijkhuis",
-          "city": "Leiden",
-          "travel_min": 60,
-          "start": "2026-12-20T09:50:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229962211",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-20T11:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803799",
-          "source": "filmladder"
-        },
         {
           "cinema": "Filmhallen",
           "city": "Amsterdam",
@@ -1730,7 +1165,7 @@
           "city": "Bussum",
           "travel_min": 18,
           "start": "2026-12-20T17:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229969313",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230090896",
           "source": "filmladder"
         },
         {
@@ -1828,43 +1263,293 @@
           "start": "2026-12-21T21:15:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229961862",
           "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Pather Panchali",
-        "year": 1955,
-        "rating": 8.2,
-        "letterboxd": "https://letterboxd.com/search/films/Pather%20Panchali%201955/",
-        "slug": "pather-panchali"
-      },
-      "showings": [
+        },
         {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T12:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229021504",
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2026-12-22T11:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229942288",
           "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Ran",
-        "year": 1985,
-        "rating": 8.2,
-        "letterboxd": "https://letterboxd.com/search/films/Ran%201985/",
-        "slug": "ran"
-      },
-      "showings": [
+        },
         {
           "cinema": "Studio/K",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-19T15:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229137074",
+          "start": "2026-12-22T11:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229944056",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T12:20:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229284807",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Fraterhuis",
+          "city": "Zwolle",
+          "travel_min": 35,
+          "start": "2026-12-22T13:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229942600",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Lieve Vrouw",
+          "city": "Amersfoort",
+          "travel_min": 0,
+          "start": "2026-12-22T13:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229943880",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T14:15:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "AnnexCinema",
+          "city": "Woerden",
+          "travel_min": 45,
+          "start": "2026-12-22T15:30:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "MIMIK",
+          "city": "Deventer",
+          "travel_min": 45,
+          "start": "2026-12-22T15:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229958214",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T15:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229960468",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto VU",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T15:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229958364",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-22T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961838",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhuis Bussum",
+          "city": "Bussum",
+          "travel_min": 18,
+          "start": "2026-12-22T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230090897",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "The Movies",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229960118",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "FilmKoepel",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2026-12-22T16:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229960770",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-22T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229943175",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-22T21:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961815",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Schuur",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2026-12-23T10:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229923637",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T13:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913104",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T13:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229959551",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T15:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229960560",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "The Movies",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229960133",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "FilmKoepel",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2026-12-23T16:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229960828",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Lieve Vrouw",
+          "city": "Amersfoort",
+          "travel_min": 0,
+          "start": "2026-12-23T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229943867",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "AnnexCinema",
+          "city": "Woerden",
+          "travel_min": 45,
+          "start": "2026-12-23T18:30:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-23T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961778",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T11:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230049927",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T12:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230050170",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-24T16:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229872944",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-24T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961597",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-24T18:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229424904",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-24T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961583",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-25T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229527243",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230049925",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-26T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229527248",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T14:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229284808",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-26T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229527246",
           "source": "filmladder"
         }
       ]
@@ -1885,108 +1570,67 @@
           "start": "2026-12-21T21:00:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229912558",
           "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "The Terminator",
-        "year": 1984,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/The%20Terminator%201984/",
-        "slug": "terminator"
-      },
-      "showings": [
+        },
         {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T10:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229774277",
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-24T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229984627",
           "source": "filmladder"
         }
       ]
     },
     {
       "film": {
-        "title": "La Haine",
-        "year": 1995,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
-        "slug": "haine"
+        "title": "Die Hard",
+        "year": 1988,
+        "rating": 8.2,
+        "letterboxd": "https://letterboxd.com/search/films/Die%20Hard%201988/",
+        "slug": "die-hard"
       },
       "showings": [
         {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T17:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803810",
+          "cinema": "Cinema Amstelveen",
+          "city": "Amstelveen",
+          "travel_min": 45,
+          "start": "2026-12-23T15:30:00+01:00",
+          "tickets": "",
           "source": "filmladder"
         },
         {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-19T17:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913093",
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-24T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229380865",
           "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Trainspotting",
-        "year": 1996,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Trainspotting%201996/",
-        "slug": "trainspotting"
-      },
-      "showings": [
+        },
         {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T18:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1227086119",
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-26T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229380867",
           "source": "filmladder"
         }
       ]
     },
     {
       "film": {
-        "title": "Monty Python and the Holy Grail",
-        "year": 1975,
+        "title": "The Seventh Seal",
+        "year": 1957,
         "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Monty%20Python%20and%20the%20Holy%20Grail%201975/",
-        "slug": "monty-python-and-the-holy-grail"
-      },
-      "showings": [
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-16T21:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229273283",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Rocky",
-        "year": 1976,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Rocky%201976/",
-        "slug": "rocky"
+        "letterboxd": "https://letterboxd.com/search/films/The%20Seventh%20Seal%201957/",
+        "slug": "seventh-seal"
       },
       "showings": [
         {
           "cinema": "EYE",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-19T20:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229538428",
+          "start": "2026-12-21T21:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229644726",
           "source": "filmladder"
         }
       ]
@@ -2004,8 +1648,188 @@
           "cinema": "LAB111",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-20T10:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229803763",
+          "start": "2026-12-22T10:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803770",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T13:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229872947",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Trainspotting",
+        "year": 1996,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/Trainspotting%201996/",
+        "slug": "trainspotting"
+      },
+      "showings": [
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-22T20:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724669",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Focus Filmtheater Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2026-12-26T19:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724670",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "La Haine",
+        "year": 1995,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
+        "slug": "haine"
+      },
+      "showings": [
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T12:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230050173",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Donnie Darko",
+        "year": 2001,
+        "rating": 8.0,
+        "letterboxd": "https://letterboxd.com/search/films/Donnie%20Darko%202001/",
+        "slug": "donnie-darko"
+      },
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-20T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803761",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229959772",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-21T18:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803802",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto VU",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229958421",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-22T17:00:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T14:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229803806",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto De Pijp",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T15:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229961174",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T16:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229962669",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "de Sien",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2026-12-25T12:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230002191",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-25T21:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230050036",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-26T14:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913127",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Secrets & Lies",
+        "year": 1996,
+        "rating": 8.0,
+        "letterboxd": "https://letterboxd.com/search/films/Secrets%20%26%20Lies%201996/",
+        "slug": "secrets-and-lies"
+      },
+      "showings": [
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-20T18:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1227086128",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1227086133",
           "source": "filmladder"
         }
       ]
