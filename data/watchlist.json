@@ -190,23 +190,5 @@
     "year": 2005,
     "slug": "the-new-world",
     "letterboxd": "https://letterboxd.com/film/the-new-world/"
-  },
-  {
-    "title": "Metropolis",
-    "year": 1927,
-    "slug": "metropolis",
-    "letterboxd": "https://letterboxd.com/film/metropolis/"
-  },
-  {
-    "title": "Synecdoche, New York",
-    "year": 2008,
-    "slug": "synecdoche-new-york",
-    "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/"
-  },
-  {
-    "title": "Minotaur",
-    "year": 2026,
-    "slug": "minotaur-2026",
-    "letterboxd": "https://letterboxd.com/film/minotaur-2026/"
   }
 ]
