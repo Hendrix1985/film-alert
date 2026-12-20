@@ -202,5 +202,11 @@
     "year": 2008,
     "slug": "synecdoche-new-york",
     "letterboxd": "https://letterboxd.com/film/synecdoche-new-york/"
+  },
+  {
+    "title": "Minotaur",
+    "year": 2026,
+    "slug": "minotaur-2026",
+    "letterboxd": "https://letterboxd.com/film/minotaur-2026/"
   }
 ]
