@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:53:22.716072+01:00",
+  "generated_at": "2026-12-22T10:00:28.422267+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,17 +112,17 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 9908,
+      "screenings": 9792,
       "scraped_at": "2026-12-22T07:53:22.716072+01:00",
-      "reused": false,
+      "reused": true,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 32,
-  "screenings_count": 9908,
+  "screenings_count": 9792,
   "screenings_scraped_at": "2026-12-22T07:53:22.716072+01:00",
-  "mode": "full",
+  "mode": "list-only",
   "watchlist": [
     {
       "title": "The Third Man",
@@ -1001,25 +1001,6 @@
     },
     {
       "film": {
-        "title": "Amadeus",
-        "year": 1984,
-        "rating": 8.4,
-        "letterboxd": "https://letterboxd.com/search/films/Amadeus%201984/",
-        "slug": "amadeus"
-      },
-      "showings": [
-        {
-          "cinema": "Filmhuis Bussum",
-          "city": "Bussum",
-          "travel_min": 18,
-          "start": "2026-12-22T10:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230146412",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
         "title": "Good Will Hunting",
         "year": 1997,
         "rating": 8.4,
@@ -1860,6 +1841,25 @@
           "travel_min": 15,
           "start": "2026-12-28T18:45:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1230134295",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Secrets & Lies",
+        "year": 1996,
+        "rating": 8.0,
+        "letterboxd": "https://letterboxd.com/search/films/Secrets%20%26%20Lies%201996/",
+        "slug": "secrets-and-lies"
+      },
+      "showings": [
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-23T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1227086133",
           "source": "filmladder"
         }
       ]
