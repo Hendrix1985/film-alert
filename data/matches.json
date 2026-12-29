@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:09:34.624936+01:00",
+  "generated_at": "2026-12-29T20:39:39.555927+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,17 +112,17 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 9075,
+      "screenings": 7808,
       "scraped_at": "2026-12-29T08:09:34.624936+01:00",
-      "reused": false,
+      "reused": true,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 32,
-  "screenings_count": 9075,
+  "screenings_count": 7808,
   "screenings_scraped_at": "2026-12-29T08:09:34.624936+01:00",
-  "mode": "full",
+  "mode": "list-only",
   "watchlist": [
     {
       "title": "The Third Man",
@@ -360,38 +360,6 @@
       "check": false,
       "showings": [
         {
-          "cinema": "Kriterion",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T12:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230134732",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-29T15:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229961201",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Lieve Vrouw",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-29T19:25:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230115698",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T20:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229860700",
-          "source": "filmladder"
-        },
-        {
           "cinema": "Springhaver",
           "city": "Utrecht",
           "travel_min": 15,
@@ -467,22 +435,6 @@
       },
       "check": false,
       "showings": [
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T18:50:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230050181",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229483085",
-          "source": "filmladder"
-        },
         {
           "cinema": "Slachtstraat",
           "city": "Utrecht",
@@ -797,38 +749,6 @@
         "slug": "fabuleux-destin-d-amelie-poulain"
       },
       "showings": [
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114856",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114247",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T12:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230050183",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-29T20:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230113703",
-          "source": "filmladder"
-        },
         {
           "cinema": "Filmhallen",
           "city": "Amsterdam",
@@ -1301,6 +1221,84 @@
     },
     {
       "film": {
+        "title": "Yi Yi",
+        "year": 2000,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/Yi%20Yi%202000/",
+        "slug": "yi-yi"
+      },
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-30T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913175",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-30T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229872953",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-31T10:25:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230133263",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-02T15:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115462",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T10:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230114714",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T10:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115471",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "La Haine",
+        "year": 1995,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
+        "slug": "haine"
+      },
+      "showings": [
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-31T12:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230274667",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
         "title": "Wild Strawberries",
         "year": 1957,
         "rating": 8.1,
@@ -1308,14 +1306,6 @@
         "slug": "wild-strawberries"
       },
       "showings": [
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-29T14:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229655023",
-          "source": "filmladder"
-        },
         {
           "cinema": "Kriterion",
           "city": "Amsterdam",
@@ -1458,84 +1448,6 @@
           "travel_min": 35,
           "start": "2027-01-04T21:30:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229655293",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Yi Yi",
-        "year": 2000,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Yi%20Yi%202000/",
-        "slug": "yi-yi"
-      },
-      "showings": [
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-30T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913175",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-30T13:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229872953",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-31T10:25:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230133263",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-02T15:35:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230115462",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-03T10:35:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114714",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-04T10:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230115471",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "La Haine",
-        "year": 1995,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
-        "slug": "haine"
-      },
-      "showings": [
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-31T12:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230274667",
           "source": "filmladder"
         }
       ]
