@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:20:00.564976+01:00",
+  "generated_at": "2026-12-29T08:09:34.624936+01:00",
   "preset": "amersfoort",
   "preset_label": "Amersfoort (home)",
   "list_url": "https://letterboxd.com/hendrix/list/classics-in-the-cinema/",
@@ -112,16 +112,16 @@
     "filmladder": {
       "cities_requested": 20,
       "cities_ok": 20,
-      "screenings": 8471,
-      "scraped_at": "2026-12-27T10:20:00.564976+01:00",
+      "screenings": 9075,
+      "scraped_at": "2026-12-29T08:09:34.624936+01:00",
       "reused": false,
       "ok": true
     }
   },
   "problems": [],
   "watchlist_count": 32,
-  "screenings_count": 8471,
-  "screenings_scraped_at": "2026-12-27T10:20:00.564976+01:00",
+  "screenings_count": 9075,
+  "screenings_scraped_at": "2026-12-29T08:09:34.624936+01:00",
   "mode": "full",
   "watchlist": [
     {
@@ -227,7 +227,7 @@
       "year": 1946,
       "slug": "its-a-wonderful-life",
       "letterboxd": "https://letterboxd.com/film/its-a-wonderful-life/",
-      "showing": true
+      "showing": false
     },
     {
       "title": "Aliens",
@@ -360,102 +360,6 @@
       "check": false,
       "showings": [
         {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-27T10:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229860702",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-27T12:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392324",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-27T15:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229961444",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Gigant",
-          "city": "Apeldoorn",
-          "travel_min": 30,
-          "start": "2026-12-27T15:10:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229566273",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Lieve Vrouw",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-27T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230115694",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T13:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229392320",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-28T13:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229424906",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T15:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913149",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Fraterhuis",
-          "city": "Zwolle",
-          "travel_min": 35,
-          "start": "2026-12-28T19:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229830097",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "MIMIK",
-          "city": "Deventer",
-          "travel_min": 45,
-          "start": "2026-12-28T19:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229824809",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Rialto Silo",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T19:45:00+01:00",
-          "tickets": "",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T20:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229860701",
-          "source": "filmladder"
-        },
-        {
           "cinema": "Kriterion",
           "city": "Amsterdam",
           "travel_min": 35,
@@ -516,7 +420,7 @@
           "city": "Bussum",
           "travel_min": 18,
           "start": "2026-12-31T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230265235",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230309999",
           "source": "filmladder"
         },
         {
@@ -526,25 +430,29 @@
           "start": "2027-01-01T19:50:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229828084",
           "source": "filmladder"
-        }
-      ],
-      "new": false
-    },
-    {
-      "film": {
-        "title": "It's a Wonderful Life",
-        "year": 1946,
-        "letterboxd": "https://letterboxd.com/film/its-a-wonderful-life/",
-        "slug": "its-a-wonderful-life"
-      },
-      "check": false,
-      "showings": [
+        },
         {
-          "cinema": "Cinema The Pulse",
+          "cinema": "Kriterion",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-27T18:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229984908",
+          "start": "2027-01-03T15:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230305489",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T14:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230049905",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Fraterhuis",
+          "city": "Zwolle",
+          "travel_min": 35,
+          "start": "2027-01-04T15:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230304438",
           "source": "filmladder"
         }
       ],
@@ -559,38 +467,6 @@
       },
       "check": false,
       "showings": [
-        {
-          "cinema": "MIMIK",
-          "city": "Deventer",
-          "travel_min": 45,
-          "start": "2026-12-28T10:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229748634",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Slachtstraat",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-28T11:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229961335",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T12:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913145",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T14:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230049966",
-          "source": "filmladder"
-        },
         {
           "cinema": "De Uitkijk",
           "city": "Amsterdam",
@@ -654,6 +530,46 @@
           "start": "2027-01-02T12:00:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1230114833",
           "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230049967",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T12:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230114851",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Gigant",
+          "city": "Apeldoorn",
+          "travel_min": 30,
+          "start": "2027-01-04T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230305101",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kijkhuis",
+          "city": "Leiden",
+          "travel_min": 60,
+          "start": "2027-01-04T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229784919",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T20:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724875",
+          "source": "filmladder"
         }
       ],
       "new": false
@@ -701,7 +617,7 @@
           "city": "Bussum",
           "travel_min": 18,
           "start": "2027-01-01T13:05:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230265260",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230310032",
           "source": "filmladder"
         },
         {
@@ -735,6 +651,113 @@
           "start": "2027-01-02T20:00:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1230128773",
           "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T10:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230128772",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229566166",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T14:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229566246",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Het Ketelhuis",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T14:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230288237",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmtheater Hilversum",
+          "city": "Hilversum",
+          "travel_min": 20,
+          "start": "2027-01-03T15:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229566153",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T18:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229655290",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T19:00:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "EYE",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229784891",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T12:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230114726",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Cinema The Pulse",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T13:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230128771",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2027-01-04T20:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230132485",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Back to the Future",
+        "year": 1985,
+        "rating": 8.5,
+        "letterboxd": "https://letterboxd.com/search/films/Back%20to%20the%20Future%201985/",
+        "slug": "back-to-the-future"
+      },
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T10:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230114837",
+          "source": "filmladder"
         }
       ]
     },
@@ -754,6 +777,14 @@
           "start": "2027-01-01T12:30:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229737900",
           "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2027-01-03T14:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115580",
+          "source": "filmladder"
         }
       ]
     },
@@ -766,86 +797,6 @@
         "slug": "fabuleux-destin-d-amelie-poulain"
       },
       "showings": [
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-27T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114699",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-27T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114165",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Studio/K",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-27T11:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230134518",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-27T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229424905",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Schuur",
-          "city": "Haarlem",
-          "travel_min": 60,
-          "start": "2026-12-27T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1228993618",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229655445",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhallen",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114773",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "The Movies",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T11:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114207",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Filmhuis Bussum",
-          "city": "Bussum",
-          "travel_min": 18,
-          "start": "2026-12-28T13:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230265217",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Lieve Vrouw",
-          "city": "Amersfoort",
-          "travel_min": 0,
-          "start": "2026-12-28T17:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230115675",
-          "source": "filmladder"
-        },
         {
           "cinema": "Filmhallen",
           "city": "Amsterdam",
@@ -943,11 +894,27 @@
           "source": "filmladder"
         },
         {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-31T11:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287272",
+          "source": "filmladder"
+        },
+        {
           "cinema": "De Uitkijk",
           "city": "Amsterdam",
           "travel_min": 35,
           "start": "2026-12-31T14:00:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229467963",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "The Movies",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-01T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287888",
           "source": "filmladder"
         },
         {
@@ -991,11 +958,43 @@
           "source": "filmladder"
         },
         {
+          "cinema": "FilmKoepel",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2027-01-02T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287712",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-02T11:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287331",
+          "source": "filmladder"
+        },
+        {
           "cinema": "Springhaver",
           "city": "Utrecht",
           "travel_min": 15,
           "start": "2027-01-02T11:45:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1230115726",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-02T11:50:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230274663",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Lieve Vrouw",
+          "city": "Amersfoort",
+          "travel_min": 0,
+          "start": "2027-01-02T13:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230288418",
           "source": "filmladder"
         },
         {
@@ -1021,48 +1020,101 @@
           "start": "2027-01-02T16:15:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1230115659",
           "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Die Hard",
-        "year": 1988,
-        "rating": 8.2,
-        "letterboxd": "https://letterboxd.com/search/films/Die%20Hard%201988/",
-        "slug": "die-hard"
-      },
-      "showings": [
+        },
         {
-          "cinema": "de Sien",
-          "city": "Utrecht",
-          "travel_min": 15,
-          "start": "2026-12-27T14:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229380866",
+          "cinema": "FilmKoepel",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2027-01-03T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287742",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T11:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287388",
           "source": "filmladder"
         },
         {
           "cinema": "The Movies",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-27T21:20:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229784990",
+          "start": "2027-01-03T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287115",
           "source": "filmladder"
         },
         {
-          "cinema": "Studio/K",
+          "cinema": "Rialto VU",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2027-01-02T16:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230178631",
+          "start": "2027-01-03T14:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230159932",
           "source": "filmladder"
         },
         {
-          "cinema": "Cinema Amstelveen",
-          "city": "Amstelveen",
-          "travel_min": 45,
-          "start": "2027-01-02T19:45:00+01:00",
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T17:00:00+01:00",
           "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Lieve Vrouw",
+          "city": "Amersfoort",
+          "travel_min": 0,
+          "start": "2027-01-03T20:55:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230288419",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T10:05:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230114728",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "FilmKoepel",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2027-01-04T11:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287774",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Filmhallen",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T11:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287447",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Springhaver",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2027-01-04T11:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115546",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "The Movies",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230287189",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Slachtstraat",
+          "city": "Utrecht",
+          "travel_min": 15,
+          "start": "2027-01-04T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115536",
           "source": "filmladder"
         }
       ]
@@ -1088,153 +1140,161 @@
     },
     {
       "film": {
-        "title": "The Seventh Seal",
-        "year": 1957,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/The%20Seventh%20Seal%201957/",
-        "slug": "seventh-seal"
+        "title": "Die Hard",
+        "year": 1988,
+        "rating": 8.2,
+        "letterboxd": "https://letterboxd.com/search/films/Die%20Hard%201988/",
+        "slug": "die-hard"
       },
       "showings": [
         {
-          "cinema": "EYE",
+          "cinema": "Studio/K",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2026-12-27T21:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229566170",
+          "start": "2027-01-02T16:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230178631",
           "source": "filmladder"
         },
         {
-          "cinema": "EYE",
+          "cinema": "Cinema Amstelveen",
+          "city": "Amstelveen",
+          "travel_min": 45,
+          "start": "2027-01-02T19:45:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Unforgiven",
+        "year": 1992,
+        "rating": 8.2,
+        "letterboxd": "https://letterboxd.com/search/films/Unforgiven%201992/",
+        "slug": "unforgiven"
+      },
+      "showings": [
+        {
+          "cinema": "Pathé Tuschinski",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2027-01-01T13:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229566171",
+          "start": "2027-01-03T10:10:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230214931",
           "source": "filmladder"
         },
         {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-01T18:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230114777",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Cinema The Pulse",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-01T19:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230178176",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "De Uitkijk",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-02T14:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229566243",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2027-01-02T16:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229824465",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-02T18:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229724881",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "de Sien",
+          "cinema": "Pathé Rembrandt Utrecht",
           "city": "Utrecht",
           "travel_min": 15,
-          "start": "2027-01-02T18:40:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230178673",
+          "start": "2027-01-03T10:50:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197389",
           "source": "filmladder"
         },
         {
-          "cinema": "LAB111",
+          "cinema": "Pathé Haarlem",
+          "city": "Haarlem",
+          "travel_min": 60,
+          "start": "2027-01-03T17:50:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197424",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Tuschinski",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2027-01-02T19:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229596759",
+          "start": "2027-01-03T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230214932",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé City",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T18:40:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197338",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Arnhem",
+          "city": "Arnhem",
+          "travel_min": 58,
+          "start": "2027-01-03T19:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197444",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Amersfoort",
+          "city": "Amersfoort",
+          "travel_min": 0,
+          "start": "2027-01-03T20:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197433",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Amsterdam Noord",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T20:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197509",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Arena",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T20:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197329",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Ede",
+          "city": "Ede",
+          "travel_min": 40,
+          "start": "2027-01-03T21:20:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197479",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé City",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T18:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197339",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Zwolle",
+          "city": "Zwolle",
+          "travel_min": 35,
+          "start": "2027-01-04T20:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230214980",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Pathé Arena",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T21:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230197330",
           "source": "filmladder"
         }
       ]
     },
     {
       "film": {
-        "title": "Yi Yi",
-        "year": 2000,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Yi%20Yi%202000/",
-        "slug": "yi-yi"
+        "title": "Metropolis",
+        "year": 1927,
+        "rating": 8.2,
+        "letterboxd": "https://letterboxd.com/search/films/Metropolis%201927/",
+        "slug": "metropolis"
       },
       "showings": [
         {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T10:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913152",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-30T10:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229913175",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-30T13:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229872953",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-31T10:25:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230133263",
-          "source": "filmladder"
-        },
-        {
-          "cinema": "LAB111",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2027-01-02T15:35:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230115462",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Rocky",
-        "year": 1976,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Rocky%201976/",
-        "slug": "rocky"
-      },
-      "showings": [
-        {
-          "cinema": "EYE",
-          "city": "Amsterdam",
-          "travel_min": 35,
-          "start": "2026-12-28T20:45:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229538427",
+          "cinema": "De Lieve Vrouw",
+          "city": "Amersfoort",
+          "travel_min": 0,
+          "start": "2027-01-03T19:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229007712",
           "source": "filmladder"
         }
       ]
@@ -1254,6 +1314,14 @@
           "travel_min": 35,
           "start": "2026-12-29T14:30:00+01:00",
           "tickets": "https://www.filmladder.nl/kaartjes/1229655023",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-31T14:10:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230305462",
           "source": "filmladder"
         },
         {
@@ -1309,53 +1377,165 @@
           "city": "Bussum",
           "travel_min": 18,
           "start": "2027-01-02T16:30:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1230265291",
-          "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Trainspotting",
-        "year": 1996,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/Trainspotting%201996/",
-        "slug": "trainspotting"
-      },
-      "showings": [
-        {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2026-12-31T15:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229724671",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230310071",
           "source": "filmladder"
         },
         {
-          "cinema": "Focus Filmtheater Arnhem",
-          "city": "Arnhem",
-          "travel_min": 58,
-          "start": "2027-01-02T21:15:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229724672",
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-02T16:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230305468",
           "source": "filmladder"
-        }
-      ]
-    },
-    {
-      "film": {
-        "title": "Sátántangó",
-        "year": 1994,
-        "rating": 8.1,
-        "letterboxd": "https://letterboxd.com/search/films/S%C3%A1t%C3%A1ntang%C3%B3%201994/",
-        "slug": "satantango"
-      },
-      "showings": [
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T12:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230305482",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T16:20:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229655291",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Rialto Silo",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T16:30:00+01:00",
+          "tickets": "",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T19:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229655094",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Het Ketelhuis",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230304474",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Kriterion",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T16:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230305498",
+          "source": "filmladder"
+        },
         {
           "cinema": "EYE",
           "city": "Amsterdam",
           "travel_min": 35,
-          "start": "2027-01-02T11:00:00+01:00",
-          "tickets": "https://www.filmladder.nl/kaartjes/1229467108",
+          "start": "2027-01-04T16:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229724882",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "Fraterhuis",
+          "city": "Zwolle",
+          "travel_min": 35,
+          "start": "2027-01-04T18:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230304439",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T21:30:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229655293",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "Yi Yi",
+        "year": 2000,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/Yi%20Yi%202000/",
+        "slug": "yi-yi"
+      },
+      "showings": [
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-30T10:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229913175",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-30T13:15:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1229872953",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-31T10:25:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230133263",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-02T15:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115462",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-03T10:35:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230114714",
+          "source": "filmladder"
+        },
+        {
+          "cinema": "LAB111",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2027-01-04T10:45:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230115471",
+          "source": "filmladder"
+        }
+      ]
+    },
+    {
+      "film": {
+        "title": "La Haine",
+        "year": 1995,
+        "rating": 8.1,
+        "letterboxd": "https://letterboxd.com/search/films/La%20Haine%201995/",
+        "slug": "haine"
+      },
+      "showings": [
+        {
+          "cinema": "De Uitkijk",
+          "city": "Amsterdam",
+          "travel_min": 35,
+          "start": "2026-12-31T12:00:00+01:00",
+          "tickets": "https://www.filmladder.nl/kaartjes/1230274667",
           "source": "filmladder"
         }
       ]
